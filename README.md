@@ -3,11 +3,11 @@
 <!-- START_dashboard -->
 
 ### 📊 Market Overview
-*Last Updated: 2026-11-29 04:47:50 (UTC)*
+*Last Updated: 2026-11-30 05:22:52 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$270,612,373,610** | 🔴 -0.06% | 🔴 -0.11% |
+| **$270,305,995,462** | 🔴 -0.11% | 🔴 -0.27% |
 
 ### 📈 Charts
 | Market Cap History | Market Dominance |
@@ -15,11 +15,11 @@
 | ![History](data/stablecoin_marketcap_plot.png) | ![Dominance](data/stablecoin_dominance_plot.png) |
 
 ### 📰 Latest News
-- [3 Japanese Financial Stocks Tied To Stablecoin Rails Investors Should Watch - Yahoo Finance](https://news.google.com/rss/articles/CBMingFBVV95cUxNa3RfSW5DSzllR2ZRcFczNzRTbVlmTFEtYWJtM0NoWTRrWnBQOHZIWkI3b0RBYVU1NXVyc2g1RXJVOVBoclJMSllYdEIyY2FwdXNSczA5U0p3RUN2QS1SemN3ME9BSFRHa1VTenpFTFhBeFdWYWJDSXZTNzlDUGlVYTk5Nl81TkJKeTZtdUJRVWhtM2MyX0tmRGdUc1FfZw?oc=5) (Sun, 29 Nov 2026 04:10:00 GMT)
-- [Ukraine passes crypto tax bill, leaving a question for stablecoin recipients - CryptoSlate](https://news.google.com/rss/articles/CBMiogFBVV95cUxOWkZqZ0RnampuUkgtWDNBVEJyUXhCcDVpY0pRV0VZVzFuUk1WQWFYUEpCXzZDTmxQLVA0Q3JHa05RWlZaOE95X0hzT1FVUEJiQURkNXhmbmhrT2h6SmJWNWNqZ201X1U1Z3hMOXFpQ0ZCeUp4Y1JxcWZIZWh6MEJ1YlRYdUhYLUZxVWVCU3RocGQ1bV9fN3Z1Rng3RTNOVjJDZlE?oc=5) (Sat, 28 Nov 2026 23:30:29 GMT)
-- [Bank of Japan maps stablecoin links to central bank money - Cryptonews](https://news.google.com/rss/articles/CBMifkFVX3lxTE5KTVJOTGpxb0tGSm5xY1Y2bUxSa3laWFFyNVBpa3RnUmpxUlV1WTJ4R2tyM1pMOF9vLVh0NjAzX1FObWNlNHU5SUZXZmNsbExyMzNPbzIzd2lWSWkzQmpaX2JiU2xEVmIyckV0UE9aLXB5eFotNl9zbFBjNFIwdw?oc=5) (Sat, 28 Nov 2026 23:21:03 GMT)
-- [Trumps’ Crypto Token Sinks 50% as Billionaire Ups Attack - Bloomberg.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxPd0hoekpQejZBQm1kR3pDUGRUYVBMZlhjb1EyTnpNWkxNVWpPeVlDQ2Q5VHphSTVrX0IzMzhqMThBTFR0aGd5SjB3X3Z1d1ZJbFpYeGIwRGRzUTdjc1BmU3FBUW9UaEZ0WkYtc09RVENzelJhZTVzTU1aNG15UXh0eEtqX0lNQWVlaHBfRk1QR3ZGVllXZms2R25EV01Mc0J6RDhMYVRaMjJWMlZTdlJGdzluTkw?oc=5) (Sat, 28 Nov 2026 20:27:25 GMT)
-- [Norwegian Digital Asset Platform NBX Teams Up with Visa for Stablecoin linked Payments Card - Crowdfund Insider](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQV3dqN0FFcXZVeVEtN180eVVSUEIxYUhQR1Z6emZ1QnBOalVjTkY1bTBCZ193VzBISDZ0TXZ0elIxdm5RSlFkQUhaODJIUGNFMEh6Zi1kb1FJcHc2OGpzMmJRMi1yTzVtQW1YcGg3SnFha3huc3BXVjgxQ0NHeE94RXphQ09kYjZEYWRTc3hvdzlxb3ZRRFdqZTFTaXBGQnNzaVZOTnhsdDVvTXdoWHNfTmFGNlhtc2EtLWlfd0NkY1FveW45bjNZcUltTWNjRWtCNXRxc19lNA?oc=5) (Sat, 28 Nov 2026 18:44:05 GMT)
+- [Stablecoin market cap across all chains slips to $278.6B - Cryptonews.net](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKRV95bDd6R0tqdjNla21oNmtLVTRsUGk4eWc5Ty1uNHRGZkpRbUw0QTJQZGFsWEhNOV9ERHlTaUlrUUFuT2g5cXZzbE9COWhYaS16am83NGp4UQ?oc=5) (Mon, 30 Nov 2026 03:37:21 GMT)
+- [Toss Bank, Zodia Markets complete cross-border stablecoin transfer trial - The Korea Herald](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBib0VZSFhlTVJFMllqaGI4bmRmeVBuc0t1MVAtTWo5UW15dDd3SzVuRTdPcTAtYUlwSzVOaFEyV3Rnc3EySnVJb09jUElhM1FoWnJ4YjdFOA?oc=5) (Mon, 30 Nov 2026 02:21:20 GMT)
+- [Brazil’s stock exchange wants a stablecoin to settle tokenized trades around the clock - CryptoSlate](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSkw2aFVBZGhIbzUtN2VFVjhXVlRzYm92MGdaLUhaLXJiX3pFcXlyVkNXZ192endJQjdXYnRkcW03X3hsOWxGanZPaHF2WTdReUxJTlg5ZFlDMkd5S2FfWnl3TTVxM05RbWxjN19aZVZDbXp3a19qTktDcUFfMFRFV0U2R1Fjb2RUb3NXLTFYM18wUmR0WWNGbUp6SzA2ZVdQckg5eEwyY3kzSmpCbEE0?oc=5) (Mon, 30 Nov 2026 01:10:00 GMT)
+- [Naver, Kakao vie for lead in won stablecoin market - 매일경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UNEJCREVobE1zbEU2dGE0SG1RUzZEYVJhd2xUWUJnZjFiMUZWTFQxRGZHMFNJSG1Kb1daQnBHQnZObnhLU2xxNFFwMF92aXY5ZXc?oc=5) (Mon, 30 Nov 2026 00:49:10 GMT)
+- [Midnight Foundation, WEA JAPAN and NETSTARS Partner to Bring Privacy to Stablecoin Payments - FF News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPczFBUzNKc3F6LWhBeERNRUpMQk1CTld5NHNVbzJ3dmZCMmF2SzdGZ0hnU3BvU0xQRW0xemllQmdxeXZ1YjNOdkhvTmNaeUo0dV82WXI5ejgtYV9JWFUzNnRjdlFLUEZFR3ZqcW53aDhxSTZKOGhfblR4X281M2k5MkkzdThJQVV3QzJaUVRhVGpCN1J4SEFLSFZaVjBZNXJDN2p2UzVnU0lNU0E?oc=5) (Sun, 29 Nov 2026 23:34:27 GMT)
 
 <!-- END_dashboard -->
 
