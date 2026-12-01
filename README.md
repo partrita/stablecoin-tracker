@@ -3,11 +3,11 @@
 <!-- START_dashboard -->
 
 ### 📊 Market Overview
-*Last Updated: 2026-11-30 05:22:52 (UTC)*
+*Last Updated: 2026-12-01 13:17:09 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$270,305,995,462** | 🔴 -0.11% | 🔴 -0.27% |
+| **$269,524,285,753** | 🔴 -0.29% | 🔴 -0.78% |
 
 ### 📈 Charts
 | Market Cap History | Market Dominance |
@@ -15,11 +15,11 @@
 | ![History](data/stablecoin_marketcap_plot.png) | ![Dominance](data/stablecoin_dominance_plot.png) |
 
 ### 📰 Latest News
-- [Stablecoin market cap across all chains slips to $278.6B - Cryptonews.net](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKRV95bDd6R0tqdjNla21oNmtLVTRsUGk4eWc5Ty1uNHRGZkpRbUw0QTJQZGFsWEhNOV9ERHlTaUlrUUFuT2g5cXZzbE9COWhYaS16am83NGp4UQ?oc=5) (Mon, 30 Nov 2026 03:37:21 GMT)
-- [Toss Bank, Zodia Markets complete cross-border stablecoin transfer trial - The Korea Herald](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBib0VZSFhlTVJFMllqaGI4bmRmeVBuc0t1MVAtTWo5UW15dDd3SzVuRTdPcTAtYUlwSzVOaFEyV3Rnc3EySnVJb09jUElhM1FoWnJ4YjdFOA?oc=5) (Mon, 30 Nov 2026 02:21:20 GMT)
-- [Brazil’s stock exchange wants a stablecoin to settle tokenized trades around the clock - CryptoSlate](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSkw2aFVBZGhIbzUtN2VFVjhXVlRzYm92MGdaLUhaLXJiX3pFcXlyVkNXZ192endJQjdXYnRkcW03X3hsOWxGanZPaHF2WTdReUxJTlg5ZFlDMkd5S2FfWnl3TTVxM05RbWxjN19aZVZDbXp3a19qTktDcUFfMFRFV0U2R1Fjb2RUb3NXLTFYM18wUmR0WWNGbUp6SzA2ZVdQckg5eEwyY3kzSmpCbEE0?oc=5) (Mon, 30 Nov 2026 01:10:00 GMT)
-- [Naver, Kakao vie for lead in won stablecoin market - 매일경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UNEJCREVobE1zbEU2dGE0SG1RUzZEYVJhd2xUWUJnZjFiMUZWTFQxRGZHMFNJSG1Kb1daQnBHQnZObnhLU2xxNFFwMF92aXY5ZXc?oc=5) (Mon, 30 Nov 2026 00:49:10 GMT)
-- [Midnight Foundation, WEA JAPAN and NETSTARS Partner to Bring Privacy to Stablecoin Payments - FF News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPczFBUzNKc3F6LWhBeERNRUpMQk1CTld5NHNVbzJ3dmZCMmF2SzdGZ0hnU3BvU0xQRW0xemllQmdxeXZ1YjNOdkhvTmNaeUo0dV82WXI5ejgtYV9JWFUzNnRjdlFLUEZFR3ZqcW53aDhxSTZKOGhfblR4X281M2k5MkkzdThJQVV3QzJaUVRhVGpCN1J4SEFLSFZaVjBZNXJDN2p2UzVnU0lNU0E?oc=5) (Sun, 29 Nov 2026 23:34:27 GMT)
+- [ACU Seeks To Preserve CU Flexibility As Fed Implements GENIUS Act - CU Today](https://news.google.com/rss/articles/CBMipAFBVV95cUxOd0xjVnlpOFU1eVBUeGN4Y2FCQW1FdzRaWTlUMmhyeHdaVlpGY21xZW9qSlRRSVNLOVVtYlBwRGJ1N3JlSGpXX0lfXzd5c1A1dklZWmRxdjNnaGNKaGE4dDdpWVY1bHBoMzBjMWhrM0NfZnkySGdYUmxWWWhmTnRnSmtBbVZyN3RrcnB3TDJoeTZ3dzRMLVQ1RVljV3FJY3gxd1Z5aw?oc=5) (Tue, 01 Dec 2026 13:17:01 GMT)
+- [AMINA Bank adds institutional access to Open USD stablecoin - ATM Marketplace](https://news.google.com/rss/articles/CBMinAFBVV95cUxPb3k3RVBXQ0txVndTdFpUZ3NIV1F0NUtGT3o2bXJuRk9FLVlPWGV1bUIwdDFZcjRmVGNTLTY3TXExbEhCYkJfVEZXWFAyQ29hQXZZZzAzSnZIYm1XbEtRcWwwRS1Eb3FKb0sxaDNUVUpRZG9lTy1EWFNKM2RfMWZpd2J0NzFfaVBrbXdjRnZ1TFBnOEJ6c3cwVW1YLTg?oc=5) (Tue, 01 Dec 2026 13:09:04 GMT)
+- [Binance eyes a comeback in the Philippines with a $29.7 billion stablecoin opportunity - CryptoSlate](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDdEcjNkRkxCclZIWkhxQ01MbEZpX29UWC1pc3ZrNDFqYzJHYnA5Y19TcWtxQURUa0c3YTZBSzg4QzJpcDdOaDczOC1vT1lGelhxUm9qUU85T3ZGLUlQTnpkLWtnUkdJU1Y1bEd3bXlJVldwTGZBaV9aZ2M1WHVpbUdubzNFTFZmYmFhYmRUUVZ4YkR2V2xiNnp4TlI2djRBZWpsSERCMlJXTTI5Rjdj?oc=5) (Tue, 01 Dec 2026 12:50:40 GMT)
+- [Toss Bank tests USDC transfers with Zodia - The Paypers](https://news.google.com/rss/articles/CBMisgFBVV95cUxNZFBna2FLTEFRc0x6MGVWR0tDSVJDeThOekhaN193alB6el9HTGVHaHo5U1ZCRGwtNVdGcGg3Y3dxM2NROWlJNVp0WGwwYnNnMDB1d25uTUQwcHJWcnVoU2FYNjNQSWdwLVFSQm50T1pqZEZoSWJvQ0dxRXR4dU5oVTVfRUVOUldvbVprZ0hLVVVESVZLZkRFY3dkODhMVVZzU2M5YnZha3d1UTB0Tl85eUNB?oc=5) (Tue, 01 Dec 2026 12:19:59 GMT)
+- [Netmarble, Kakao Team Up to Build Won-Backed Stablecoin Payments for Video Games - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE5yMnZrQ3B4NHNNZU0ybnl1UkNxazFndGJ1VENHd2l5NEJNRXRWbkpFTGxnR2lyZ0dPMnlOUnE1di10dWRqdjdIdi1EWVp4c19CQzdtUVlxdUU4Rkc3b0xQNEthS0ZkQWlmbVVhUTllU1lMeUNaLVE?oc=5) (Tue, 01 Dec 2026 11:35:00 GMT)
 
 <!-- END_dashboard -->
 
