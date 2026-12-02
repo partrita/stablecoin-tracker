@@ -1,14 +1,14 @@
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-01 13:17:09 (UTC)*
+*Last Updated: 2026-12-02 21:43:08 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$269,524,285,753** | 🔴 -0.29% | 🔴 -0.78% |
+| **$269,800,173,565** | 🟢 +0.10% | 🔴 -0.68% |
 
 ### 📰 Latest News
-- [ACU Seeks To Preserve CU Flexibility As Fed Implements GENIUS Act - CU Today](https://news.google.com/rss/articles/CBMipAFBVV95cUxOd0xjVnlpOFU1eVBUeGN4Y2FCQW1FdzRaWTlUMmhyeHdaVlpGY21xZW9qSlRRSVNLOVVtYlBwRGJ1N3JlSGpXX0lfXzd5c1A1dklZWmRxdjNnaGNKaGE4dDdpWVY1bHBoMzBjMWhrM0NfZnkySGdYUmxWWWhmTnRnSmtBbVZyN3RrcnB3TDJoeTZ3dzRMLVQ1RVljV3FJY3gxd1Z5aw?oc=5) (Tue, 01 Dec 2026 13:17:01 GMT)
-- [AMINA Bank adds institutional access to Open USD stablecoin - ATM Marketplace](https://news.google.com/rss/articles/CBMinAFBVV95cUxPb3k3RVBXQ0txVndTdFpUZ3NIV1F0NUtGT3o2bXJuRk9FLVlPWGV1bUIwdDFZcjRmVGNTLTY3TXExbEhCYkJfVEZXWFAyQ29hQXZZZzAzSnZIYm1XbEtRcWwwRS1Eb3FKb0sxaDNUVUpRZG9lTy1EWFNKM2RfMWZpd2J0NzFfaVBrbXdjRnZ1TFBnOEJ6c3cwVW1YLTg?oc=5) (Tue, 01 Dec 2026 13:09:04 GMT)
-- [Binance eyes a comeback in the Philippines with a $29.7 billion stablecoin opportunity - CryptoSlate](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDdEcjNkRkxCclZIWkhxQ01MbEZpX29UWC1pc3ZrNDFqYzJHYnA5Y19TcWtxQURUa0c3YTZBSzg4QzJpcDdOaDczOC1vT1lGelhxUm9qUU85T3ZGLUlQTnpkLWtnUkdJU1Y1bEd3bXlJVldwTGZBaV9aZ2M1WHVpbUdubzNFTFZmYmFhYmRUUVZ4YkR2V2xiNnp4TlI2djRBZWpsSERCMlJXTTI5Rjdj?oc=5) (Tue, 01 Dec 2026 12:50:40 GMT)
-- [Toss Bank tests USDC transfers with Zodia - The Paypers](https://news.google.com/rss/articles/CBMisgFBVV95cUxNZFBna2FLTEFRc0x6MGVWR0tDSVJDeThOekhaN193alB6el9HTGVHaHo5U1ZCRGwtNVdGcGg3Y3dxM2NROWlJNVp0WGwwYnNnMDB1d25uTUQwcHJWcnVoU2FYNjNQSWdwLVFSQm50T1pqZEZoSWJvQ0dxRXR4dU5oVTVfRUVOUldvbVprZ0hLVVVESVZLZkRFY3dkODhMVVZzU2M5YnZha3d1UTB0Tl85eUNB?oc=5) (Tue, 01 Dec 2026 12:19:59 GMT)
-- [Netmarble, Kakao Team Up to Build Won-Backed Stablecoin Payments for Video Games - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE5yMnZrQ3B4NHNNZU0ybnl1UkNxazFndGJ1VENHd2l5NEJNRXRWbkpFTGxnR2lyZ0dPMnlOUnE1di10dWRqdjdIdi1EWVp4c19CQzdtUVlxdUU4Rkc3b0xQNEthS0ZkQWlmbVVhUTllU1lMeUNaLVE?oc=5) (Tue, 01 Dec 2026 11:35:00 GMT)
+- [Jamaica Eyes JAM-DEX Rule for Stablecoin Cash-Outs and Spending - The Defiant](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaHJwYWVGcldmcTlRMktqalB6dFF1ejQxUGlxNzFaUzhZc2ZCMWNfWDRtMUZBOGJncXhiaG45ZlZJZWNRdU9mMXY4d2xsQ2FjemdkOFp4cE11bTVCdWlNMlgxX3pBalNkM1cyUzhaT0p4YlRLM2JWNEt1amFnbUZZTEVzUEJLaWwtb3pBeHFBZTV5NjZyMzBXTlZ3SVpmbEM5QTZweWhNWE4?oc=5) (Wed, 02 Dec 2026 21:28:17 GMT)
+- [US Stablecoin Regulation: The Race to Meet the GENIUS Act 2027 Deadline - FF News](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTRIM0dNUEdDOF9BNVh4enhIeERfQWNkOHhYcm9uZWwtckZMaFF1MWZKTEViZXRuT1J1QVFldEw1TXJ3WWdVN0t5ZWgtV0RhUEJDQkhhZERIRE5jLXBUVEFVMTdxSjV0c1FTVF91VWlLaDhTVUpfWnU4elNRQ3ZoUG1uRS1nQjE5U0Y3V3h3dXEwS1RuSkFkMTZlYmhNQmxPV3haTC1sNi1PUmx2?oc=5) (Wed, 02 Dec 2026 21:14:59 GMT)
+- [Why Coinbase took its stablecoin rewards case to the Fed - TradingView](https://news.google.com/rss/articles/CBMivAFBVV95cUxPaWJkTC1RSS04LVJIeVVvNVNRaDNfcUwtYXVrQkh0SlVLOGJrTnp3a3NOd05jTnRoamRPVzBGVDN1Sko0U3NuRW9neTZwa3YxV1IySTh3STNIZkkzeXludWxSUnNFdzNycndrRnFmNmp3UDVhbXhmWGhpTU5aTF9PWlhYLW52WkFjeHAzQTYzODBaRTBGcTBsN1RHZ1JoYlByV19iSmc0aWV1cVZucnJheHNvdWNrQ1Jmb2RCQw?oc=5) (Wed, 02 Dec 2026 20:18:37 GMT)
+- [Aptos stablecoin supply tops $1 billion as USDC and USDT surge - Crypto Briefing](https://news.google.com/rss/articles/CBMidEFVX3lxTE9lbFUyYUhUUUh5elUxZi0yZHptaFQyQ3BOdmdXMUFKZExiYnFGbjBEbTBFWDU1akExQThCbFJDX2twXzFUaF92a0FoZFFtdEdGN0RXMGxBSmdzeWl5SWFiWXhLYzcyVERhQ19yRmdEVU9yOF9m?oc=5) (Wed, 02 Dec 2026 20:04:58 GMT)
+- [Bank groups urge Fed to ease stablecoin capital rules - Crypto News](https://news.google.com/rss/articles/CBMibkFVX3lxTFBITmZkVnNKX19objZ2aDRUbC0zTGJ1WFZXcGtHSEcwb3FQQlhCT2ZIM1hhVWFZX2x4SXdzeUc1cmZtUElfMUl2YjJEMWctS2NpZ3J4ajY5X2QxX2l1cTZxaGZBMW9EdzdOVWtpV0tB?oc=5) (Wed, 02 Dec 2026 19:56:29 GMT)
