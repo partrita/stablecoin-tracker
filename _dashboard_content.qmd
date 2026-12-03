@@ -1,14 +1,14 @@
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-02 21:43:08 (UTC)*
+*Last Updated: 2026-12-03 22:59:09 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$269,800,173,565** | 🟢 +0.10% | 🔴 -0.68% |
+| **$269,010,702,213** | 🔴 -0.29% | 🔴 -0.73% |
 
 ### 📰 Latest News
-- [Jamaica Eyes JAM-DEX Rule for Stablecoin Cash-Outs and Spending - The Defiant](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaHJwYWVGcldmcTlRMktqalB6dFF1ejQxUGlxNzFaUzhZc2ZCMWNfWDRtMUZBOGJncXhiaG45ZlZJZWNRdU9mMXY4d2xsQ2FjemdkOFp4cE11bTVCdWlNMlgxX3pBalNkM1cyUzhaT0p4YlRLM2JWNEt1amFnbUZZTEVzUEJLaWwtb3pBeHFBZTV5NjZyMzBXTlZ3SVpmbEM5QTZweWhNWE4?oc=5) (Wed, 02 Dec 2026 21:28:17 GMT)
-- [US Stablecoin Regulation: The Race to Meet the GENIUS Act 2027 Deadline - FF News](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTRIM0dNUEdDOF9BNVh4enhIeERfQWNkOHhYcm9uZWwtckZMaFF1MWZKTEViZXRuT1J1QVFldEw1TXJ3WWdVN0t5ZWgtV0RhUEJDQkhhZERIRE5jLXBUVEFVMTdxSjV0c1FTVF91VWlLaDhTVUpfWnU4elNRQ3ZoUG1uRS1nQjE5U0Y3V3h3dXEwS1RuSkFkMTZlYmhNQmxPV3haTC1sNi1PUmx2?oc=5) (Wed, 02 Dec 2026 21:14:59 GMT)
-- [Why Coinbase took its stablecoin rewards case to the Fed - TradingView](https://news.google.com/rss/articles/CBMivAFBVV95cUxPaWJkTC1RSS04LVJIeVVvNVNRaDNfcUwtYXVrQkh0SlVLOGJrTnp3a3NOd05jTnRoamRPVzBGVDN1Sko0U3NuRW9neTZwa3YxV1IySTh3STNIZkkzeXludWxSUnNFdzNycndrRnFmNmp3UDVhbXhmWGhpTU5aTF9PWlhYLW52WkFjeHAzQTYzODBaRTBGcTBsN1RHZ1JoYlByV19iSmc0aWV1cVZucnJheHNvdWNrQ1Jmb2RCQw?oc=5) (Wed, 02 Dec 2026 20:18:37 GMT)
-- [Aptos stablecoin supply tops $1 billion as USDC and USDT surge - Crypto Briefing](https://news.google.com/rss/articles/CBMidEFVX3lxTE9lbFUyYUhUUUh5elUxZi0yZHptaFQyQ3BOdmdXMUFKZExiYnFGbjBEbTBFWDU1akExQThCbFJDX2twXzFUaF92a0FoZFFtdEdGN0RXMGxBSmdzeWl5SWFiWXhLYzcyVERhQ19yRmdEVU9yOF9m?oc=5) (Wed, 02 Dec 2026 20:04:58 GMT)
-- [Bank groups urge Fed to ease stablecoin capital rules - Crypto News](https://news.google.com/rss/articles/CBMibkFVX3lxTFBITmZkVnNKX19objZ2aDRUbC0zTGJ1WFZXcGtHSEcwb3FQQlhCT2ZIM1hhVWFZX2x4SXdzeUc1cmZtUElfMUl2YjJEMWctS2NpZ3J4ajY5X2QxX2l1cTZxaGZBMW9EdzdOVWtpV0tB?oc=5) (Wed, 02 Dec 2026 19:56:29 GMT)
+- [QXMP Stablecoin Receives A- Pre-Issuance Rating From Particula - Fortune](https://news.google.com/rss/articles/CBMiogFBVV95cUxNM2cwWDA3WFpobGQ4Q19HVFV0cEp6bFlyVDRNTXlzMzJ4cFl6SF9qN1RFUGNVZF9ncUZCNmtxR01wbkd2UjdaRGdMWXdZNnNSYnp4QzFzdGdPM1pHWUt5Q0M3VE5taXVoelNEenBuWVNUZVdkUmVJUm1Sd0I2am5VMHFNaDBpX3I1ZGlUM0Rub2RueDIwWno2MWtQWlhpd19iMmc?oc=5) (Thu, 03 Dec 2026 18:47:00 GMT)
+- [Triple-A and OpenPayd Collaborate to Connect Stablecoin Payments With Local Currency Rails Across the UK and Europe - Financial IT](https://news.google.com/rss/articles/CBMivAFBVV95cUxPU3MtRVhKMzhFUVNxa1dwYm1FTnBaeGc4ZVVET1FkTHNfWUdQWnpVZzZwQ1BBUFYyQ24tNDk0VU5uV0pmZ1lDWE1ydlJKTEpyRm1oRjN0MjVHd0sxZEdSbjZFa0F6ZGt6QzlJenh0dmdDaEpqXy1vQ3I0SUFFTThvZEczeGpvbUx2TEZZYm9rSFRrNmFrSHhqN1RuTW5BS21SVWVTM2pwanNybG9uMjY2aUQ5NzhEUEF2dzJkbw?oc=5) (Thu, 03 Dec 2026 16:21:48 GMT)
+- [Dry Powder returns to Binance: About $780m in net Stablecoin deposits in a week - CryptoQuant](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZWsxWmJFaXZDWVNQd1BMMHhHeDFEYTIxMjZOV3h4c1puVUlVdFpxdnBJV2d1YXB0MGdZbmJqcEdiekdrUVJVUFpDcF9uNUhoZFl5elhNc3NrOWM4WFJLeE5qUFZSZ2tzdHFzWEhVWkRBOHBGTUVyNnZONkhCOVR3b1lxaE9vN2lDSW4yUHMzNXN6Q0NSNm5oQUFTaVFvOFQyWE5RUk1zSUZjYlJwNkpJU2VGTDNBNmZfdGRlNUQ2YWFYRGFYWVFXa0FYSzBieEpQbnhiYkFVX0VjWnZtOFE?oc=5) (Thu, 03 Dec 2026 16:07:57 GMT)
+- [Stripe launches managed stablecoin card programme - Finextra Research](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVV2WVc0Q0gzaGtEV29icFA2aEY1aTVmVUtiVjhacFU2R29MeUp1bTJFekxNOWdnNnd6bENCWGw0RjlvTmFHR2VKWWE3Q0RVT092ZURycEJKM25la2p0NzM1YlQ5eDVRTmpmM0JRdHNuVHhvNGY0cHlEM2hSc1dFWnd6M0VrS05KelFYdk1rNVRCZkcwX1Vn?oc=5) (Thu, 03 Dec 2026 15:25:00 GMT)
+- [U.S. Bank Groups Urge Fed to Ease Stablecoin Capital Burden - finance.biggo.com](https://news.google.com/rss/articles/CBMidkFVX3lxTE1hWWZ1djIxUjB5U1Q0TUZrR0lFa1U2V016dmVvVHZDQWZXVzl5d1FqbmtHdUxsYjFSWDIweUpWblVlSHpId19pQzBGN3VyeFkwZ1N2bUptdERWNFVOV0FVaEdmSnZTaEI5cGJhZ1NCcXVwVTlSZFE?oc=5) (Thu, 03 Dec 2026 15:05:00 GMT)
