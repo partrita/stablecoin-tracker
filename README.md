@@ -2,6 +2,11 @@
 
 [English](./README.en.md) | [한국어](./README.md)
 
+[![Daily update](https://github.com/partrita/stablecoin-tracker/actions/workflows/daily_scrape.yml/badge.svg)](https://github.com/partrita/stablecoin-tracker/actions/workflows/daily_scrape.yml)
+[![Python 3.14+](https://img.shields.io/badge/python-3.14%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/)
+[![License](https://img.shields.io/github/license/partrita/stablecoin-tracker.svg)](https://github.com/partrita/stablecoin-tracker/blob/main/LICENSE)
+[![Live demo](https://img.shields.io/badge/live%20demo-visit-2ea44f)](https://partrita.github.io/stablecoin-tracker/)
+
 <!-- START_dashboard -->
 
 ### 📊 Market Overview
@@ -17,11 +22,11 @@
 | ![History](data/stablecoin_marketcap_plot.png) | ![Dominance](data/stablecoin_dominance_plot.png) |
 
 ### 📰 Latest News
-- [Stripe launches managed stablecoin card programme for businesses - The Paypers](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdmg3OWRBQ1hKVTFBRHk1Q0RhQWFvX1VqdENqV3RSazZaSjdMM2hTZF93YmE4WTBHcmtDdll3X1dyV3N2X2NzZUVjbnNFUHlRb0dfZFhXWHhseHQ1Nm14U3BVZXlUU3Z4T09oUV9TeVZGcW1OQ044cHQ4TUhRSjR2YXVtU2w1cWdNSjJaWHZMcFNNRkxJdUpKVWFOZ3Y4N0lVQjRSNDA1Mm5ic1R3bmZpdVo1QQ?oc=5) (Fri, 04 Dec 2026 10:04:35 GMT)
-- [Circle puts South Africa at heart of Africa push - Semafor](https://news.google.com/rss/articles/CBMilgFBVV95cUxPT1lRU2pJOG4tNE1xeHBfSVROVk5LbU9VdlVwUnlUdFlTRUdsSFJDQkh5X0xOVXVzdG1IZHdLRUVGWUowVWZLQWtzcnZpMV9YdFNvU3FtWFNxUHNzUWx1bFBsNkwteDlVYkJzQ2pRTDdub0puam9HVmV5UjFFOGJhWlRvVWdab2RxRGlLcE9SZlMzSmRjMWc?oc=5) (Fri, 04 Dec 2026 09:12:00 GMT)
-- [Thunes Acquires Januar to Unite Stablecoins and SEPA - FinTech Magazine](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcnVfcktBWnZ0RlI4MTNTVUY3SEpmbG5qbUw1R1IzMHl0Rks1Q09qWWdVM2EzZGhJb1hPX0JyaFpmTTZ3NU9JTVZIdUVEUE5kQ25aWEJYOU1pSllHMjdaQ3IzaThsRFREa3hoLTk1Q2d2N1F6T3dHNGVXUlYzeWp3YnFhR0FCWDA2UWRub0VB?oc=5) (Fri, 04 Dec 2026 08:00:16 GMT)
-- [Triple-A, OpenPayd link stablecoin payments with UK, Europe currency rails - TNGlobal](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZS1NQ0d1ODZKZlhMNkR3NUl2clNjckJIbWdDZVdjTERpMHI2eFk5c3BxdkdGRjBvVlBkWktWSjcwMkxXVHZDWXVHRzhDU0o4VE9LMmVuenhlMTk5cEJickhzUUJOMGlkQVdTZVFTaHlWY0xjUkZPeURoN09UeUNYMUdGeU1LVjEyS3ZHeTFvTGVZZlBBZzVIb3lkM2o1eF9Oei03ZXpEWkE2SFJt?oc=5) (Fri, 04 Dec 2026 07:52:07 GMT)
-- [Stablecoin infrastructure providers: a guide for payment companies - The Paypers](https://news.google.com/rss/articles/CBMiugFBVV95cUxQVjRfRFVOZGVxV3pqcE9zMl9QN2ZyZ1NmVV9scDIyRDE4X1ExQjAzVnFVNU1LaG0zOTFVQkJ4WnhLYV9iUXlWWEdKRm9YU2ctQ1k3Z1Z1ZmFHTVhkM3Ixck45R0loM21Qc0h4d0s1WWEyUi11Z213cXlEdXhuNmJsbUZtRTFyMEQ3eGJib1pCUlc5eVV6NXlwUHhtbjNjNXNsTTJTSkdSajJ3UUV4aUlRWEhsRjhVZTBpQ2c?oc=5) (Fri, 04 Dec 2026 07:08:53 GMT)
+- [Fintech Payoneer takes its swing at stablecoin payments - American Banker](https://news.google.com/rss/articles/CBMiogFBVV95cUxPRGFyVGhqSXd0aXdFcU1Fb0EzU1dGUERCdW5UZGp5NjV1aEpjbWc5NVpSUW9PWm1oWGdUZ2hHdmEwNXZsQWo1cUhKTkJ2VkJFVXYzLXlfWTEwVVlmQTBDTEpnMTNiQlI0VjA0ZEdwSlhGb1B5ZVpMTGo5WGg3Ymltc01GeXotYWx4YnJCZnJXVlZwN0pXN05YZkVlaTM5TE5jdXc?oc=5) (Fri, 04 Dec 2026 19:32:11 GMT)
+- [Stablecoins or a Central Bank Digital Currency? The Future of Money and Payments in the US and Euro Area - MIT Sloan](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRzRhQlNNVTU5cy1MbkNsRmR2TTlTTjJ2b3VXdnV6a19aTkF3OTBNT3BGNFQ2TlZmNGExblY5Q01Zc1FsejExZElwa24wa0RhQzZFaThDcmpWbTJaeHo5b3NHU2UySFVtTVpoMzNMREhVN1V3OVFQSXdjZDQ4azk1Skd4UlJpYzI1bkI2aGVOZzRhdDB2M2huTkhXTWRxbk94NXFMbXFWUVpFY3Q5dFZfbkp2T0tIemdMNk1IVTVxZV9udVFtSFJHdXJoVVFKdWNhVUhBYXZRS3l5SlE?oc=5) (Fri, 04 Dec 2026 19:22:09 GMT)
+- [Banks Want Stablecoins, But Not The Capital Requirements - Forbes](https://news.google.com/rss/articles/CBMisAFBVV95cUxOLUl1MlFXeFBxWFltVWNSajU0S1RFdGJRZ1NjTFBxS1JsTGVQRVFzZHVEOG1LM3dhRWFSbWdFNDlhVlhNejJxck1YSUxQNS1kb2ZDdkdBbVZfbnE5UmVINGw3SjBaREJEMm9ZeXloazNLam83QkZXM29MV3hRZFRiSUlPNGhabnkyYmxjVVg0dDJsbGxqdTh3ZUxaR2hmM193WkFRd0UzV0hLTHp2d2IyQQ?oc=5) (Fri, 04 Dec 2026 18:28:00 GMT)
+- [Korean banks lobby to relax stablecoin ownership caps as Naver, Kakao alliances form - Ledger Insights](https://news.google.com/rss/articles/CBMitgFBVV95cUxNUEdGYXZUVkhzOUg0Rkg2X2ZRZHZNUGtmRXIyLThSZVdFZWpFNFlFelItNm42ZnRGMzV0UmotTHZreUkwNjVNejRhQjZxTHNSS3RqMGVPTk5JeDNYcEc4Snl3eTRyOFRRRXYyM0l5VG4wSzV4Q284TmRROEs1N0N2NFp2LWdtcUV1VXdXZFlsY1BleWdJT2ZMc2RPTnNZbFMyWnBQLVJXRlRjR0MweXI1MXNzQW5JUQ?oc=5) (Fri, 04 Dec 2026 18:20:59 GMT)
+- [Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings - San Luis Obispo Tribune](https://news.google.com/rss/articles/CBMic0FVX3lxTE1rdm5ZZmtWM0xYN0d0YVViMGNZcHUwUHhGbVhsbzNFbG5Ga3E5cHZyNFpRbXN2R1hHM2twN3hfZ1R2eTJnN2JENVlaSmJUUGN3MnNaU21nNFhLcWRRal9vbjJWY1JKWXl4bWttMFVFSzl6anM?oc=5) (Fri, 04 Dec 2026 16:43:10 GMT)
 
 <!-- END_dashboard -->
 
