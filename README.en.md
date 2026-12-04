@@ -2,6 +2,11 @@
 
 [한국어](./README.md) | [English](./README.en.md)
 
+[![Daily update](https://github.com/partrita/stablecoin-tracker/actions/workflows/daily_scrape.yml/badge.svg)](https://github.com/partrita/stablecoin-tracker/actions/workflows/daily_scrape.yml)
+[![Python 3.14+](https://img.shields.io/badge/python-3.14%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/)
+[![License](https://img.shields.io/github/license/partrita/stablecoin-tracker.svg)](https://github.com/partrita/stablecoin-tracker/blob/main/LICENSE)
+[![Live demo](https://img.shields.io/badge/live%20demo-visit-2ea44f)](https://partrita.github.io/stablecoin-tracker/)
+
 Tracks the market cap of the major USD stablecoins and publishes a dashboard that updates itself every day.
 
 **Live dashboard:** <https://partrita.github.io/stablecoin-tracker/>
