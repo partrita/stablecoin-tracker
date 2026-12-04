@@ -1,11 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://partrita.github.io/stablecoin-tracker/news.html</loc>
-    <lastmod>2026-12-03T22:59:01.910Z</lastmod>
+    <loc>https://partrita.github.io/stablecoin-tracker/README.en.html</loc>
+    <lastmod>2026-12-04T09:21:45.051Z</lastmod>
   </url>
   <url>
     <loc>https://partrita.github.io/stablecoin-tracker/index.html</loc>
-    <lastmod>2026-12-03T22:59:01.910Z</lastmod>
+    <lastmod>2026-12-04T09:21:45.056Z</lastmod>
+  </url>
+  <url>
+    <loc>https://partrita.github.io/stablecoin-tracker/news.html</loc>
+    <lastmod>2026-12-04T09:21:45.056Z</lastmod>
   </url>
 </urlset>
