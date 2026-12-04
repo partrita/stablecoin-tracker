@@ -1,14 +1,14 @@
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-03 22:59:09 (UTC)*
+*Last Updated: 2026-12-04 09:21:50 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$269,010,702,213** | 🔴 -0.29% | 🔴 -0.73% |
+| **$268,219,304,047** | 🔴 -0.29% | 🔴 -0.97% |
 
 ### 📰 Latest News
-- [QXMP Stablecoin Receives A- Pre-Issuance Rating From Particula - Fortune](https://news.google.com/rss/articles/CBMiogFBVV95cUxNM2cwWDA3WFpobGQ4Q19HVFV0cEp6bFlyVDRNTXlzMzJ4cFl6SF9qN1RFUGNVZF9ncUZCNmtxR01wbkd2UjdaRGdMWXdZNnNSYnp4QzFzdGdPM1pHWUt5Q0M3VE5taXVoelNEenBuWVNUZVdkUmVJUm1Sd0I2am5VMHFNaDBpX3I1ZGlUM0Rub2RueDIwWno2MWtQWlhpd19iMmc?oc=5) (Thu, 03 Dec 2026 18:47:00 GMT)
-- [Triple-A and OpenPayd Collaborate to Connect Stablecoin Payments With Local Currency Rails Across the UK and Europe - Financial IT](https://news.google.com/rss/articles/CBMivAFBVV95cUxPU3MtRVhKMzhFUVNxa1dwYm1FTnBaeGc4ZVVET1FkTHNfWUdQWnpVZzZwQ1BBUFYyQ24tNDk0VU5uV0pmZ1lDWE1ydlJKTEpyRm1oRjN0MjVHd0sxZEdSbjZFa0F6ZGt6QzlJenh0dmdDaEpqXy1vQ3I0SUFFTThvZEczeGpvbUx2TEZZYm9rSFRrNmFrSHhqN1RuTW5BS21SVWVTM2pwanNybG9uMjY2aUQ5NzhEUEF2dzJkbw?oc=5) (Thu, 03 Dec 2026 16:21:48 GMT)
-- [Dry Powder returns to Binance: About $780m in net Stablecoin deposits in a week - CryptoQuant](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZWsxWmJFaXZDWVNQd1BMMHhHeDFEYTIxMjZOV3h4c1puVUlVdFpxdnBJV2d1YXB0MGdZbmJqcEdiekdrUVJVUFpDcF9uNUhoZFl5elhNc3NrOWM4WFJLeE5qUFZSZ2tzdHFzWEhVWkRBOHBGTUVyNnZONkhCOVR3b1lxaE9vN2lDSW4yUHMzNXN6Q0NSNm5oQUFTaVFvOFQyWE5RUk1zSUZjYlJwNkpJU2VGTDNBNmZfdGRlNUQ2YWFYRGFYWVFXa0FYSzBieEpQbnhiYkFVX0VjWnZtOFE?oc=5) (Thu, 03 Dec 2026 16:07:57 GMT)
-- [Stripe launches managed stablecoin card programme - Finextra Research](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVV2WVc0Q0gzaGtEV29icFA2aEY1aTVmVUtiVjhacFU2R29MeUp1bTJFekxNOWdnNnd6bENCWGw0RjlvTmFHR2VKWWE3Q0RVT092ZURycEJKM25la2p0NzM1YlQ5eDVRTmpmM0JRdHNuVHhvNGY0cHlEM2hSc1dFWnd6M0VrS05KelFYdk1rNVRCZkcwX1Vn?oc=5) (Thu, 03 Dec 2026 15:25:00 GMT)
-- [U.S. Bank Groups Urge Fed to Ease Stablecoin Capital Burden - finance.biggo.com](https://news.google.com/rss/articles/CBMidkFVX3lxTE1hWWZ1djIxUjB5U1Q0TUZrR0lFa1U2V016dmVvVHZDQWZXVzl5d1FqbmtHdUxsYjFSWDIweUpWblVlSHpId19pQzBGN3VyeFkwZ1N2bUptdERWNFVOV0FVaEdmSnZTaEI5cGJhZ1NCcXVwVTlSZFE?oc=5) (Thu, 03 Dec 2026 15:05:00 GMT)
+- [Circle puts South Africa at heart of Africa push - Semafor](https://news.google.com/rss/articles/CBMilgFBVV95cUxPT1lRU2pJOG4tNE1xeHBfSVROVk5LbU9VdlVwUnlUdFlTRUdsSFJDQkh5X0xOVXVzdG1IZHdLRUVGWUowVWZLQWtzcnZpMV9YdFNvU3FtWFNxUHNzUWx1bFBsNkwteDlVYkJzQ2pRTDdub0puam9HVmV5UjFFOGJhWlRvVWdab2RxRGlLcE9SZlMzSmRjMWc?oc=5) (Fri, 04 Dec 2026 09:12:00 GMT)
+- [Triple-A, OpenPayd link stablecoin payments with UK, Europe currency rails - TNGlobal](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZS1NQ0d1ODZKZlhMNkR3NUl2clNjckJIbWdDZVdjTERpMHI2eFk5c3BxdkdGRjBvVlBkWktWSjcwMkxXVHZDWXVHRzhDU0o4VE9LMmVuenhlMTk5cEJickhzUUJOMGlkQVdTZVFTaHlWY0xjUkZPeURoN09UeUNYMUdGeU1LVjEyS3ZHeTFvTGVZZlBBZzVIb3lkM2o1eF9Oei03ZXpEWkE2SFJt?oc=5) (Fri, 04 Dec 2026 07:52:07 GMT)
+- [Stablecoin infrastructure providers: a guide for payment companies - The Paypers](https://news.google.com/rss/articles/CBMiugFBVV95cUxQVjRfRFVOZGVxV3pqcE9zMl9QN2ZyZ1NmVV9scDIyRDE4X1ExQjAzVnFVNU1LaG0zOTFVQkJ4WnhLYV9iUXlWWEdKRm9YU2ctQ1k3Z1Z1ZmFHTVhkM3Ixck45R0loM21Qc0h4d0s1WWEyUi11Z213cXlEdXhuNmJsbUZtRTFyMEQ3eGJib1pCUlc5eVV6NXlwUHhtbjNjNXNsTTJTSkdSajJ3UUV4aUlRWEhsRjhVZTBpQ2c?oc=5) (Fri, 04 Dec 2026 07:08:53 GMT)
+- [Verona takes verUSD stablecoin to BNB Chain - The Paypers](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUUxnQUwxd2JlbXBGenREQjVWZmJyS0YwbDVsWVJZQWpVY1lOUWZmd2tBRktrY1c3WjNMWjNhV2J0c1RIU2ppY0xtLVpuOUdRWERCZ0RXWWRqSXJpUEhnODJZNTRvZlhnR2FuaVZRb2lFWm5BN1h3VUZqdklQbmFDX2J6SHdlazVPclc1RkVkUzZVSjJLdGtLU1d0Mlc2R2JqVFBOck1zbjdBZUdPcXZxMXhSZXotbkU?oc=5) (Fri, 04 Dec 2026 07:08:53 GMT)
+- [BIS Says Stablecoins Are Becoming a New Dollar Pipeline. Where Is Tether In the Race? - Yahoo Finance](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSUZFb3VCc0hPeW5kdHN0aVZhajlXWWJJOERJNHZoN2VHRkVMckIyZmxmNWNSdDVRRnhTbGYxYmR4OEhEYzMxWGtyeDd1NkpJZzVnXzRGZWNVQzV1cUVoNkRRRndHTVU5UV9yWUJtb3htSk1rQm1CT3liSUtZdUF2UU5vak5Od1VRWWc?oc=5) (Fri, 04 Dec 2026 02:30:00 GMT)
