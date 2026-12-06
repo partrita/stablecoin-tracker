@@ -10,11 +10,11 @@
 <!-- START_dashboard -->
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-05 05:24:54 (UTC)*
+*Last Updated: 2026-12-06 05:00:09 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$268,666,339,939** | 🟢 +0.17% | 🔴 -0.78% |
+| **$268,405,886,091** | 🔴 -0.10% | 🔴 -0.82% |
 
 ### 📈 Charts
 | Market Cap History | Market Dominance |
@@ -22,11 +22,11 @@
 | ![History](data/stablecoin_marketcap_plot.png) | ![Dominance](data/stablecoin_dominance_plot.png) |
 
 ### 📰 Latest News
-- [Thunes to Acquire Januar to Expand Stablecoin Capabilities - Finovate](https://news.google.com/rss/articles/CBMihwFBVV95cUxQYkh3UjIzdDNwbWNwTlZCUl9lWk1vT3VibEdYa0IzdkFMQjZiNDJ6d2R2amhJempaeGNvYnhaTk5uUlFTMkdwVTB5c2piRXJIY3plUjBfb0JiMWFGUTVrbWtRZTJ4azJqbFNxNFE2OXI2MzdJV2xEd2tCeU9qVUV2R09hLVBTckk?oc=5) (Fri, 04 Dec 2026 20:57:06 GMT)
-- [Fintech Payoneer takes its swing at stablecoin payments - American Banker](https://news.google.com/rss/articles/CBMiogFBVV95cUxPRGFyVGhqSXd0aXdFcU1Fb0EzU1dGUERCdW5UZGp5NjV1aEpjbWc5NVpSUW9PWm1oWGdUZ2hHdmEwNXZsQWo1cUhKTkJ2VkJFVXYzLXlfWTEwVVlmQTBDTEpnMTNiQlI0VjA0ZEdwSlhGb1B5ZVpMTGo5WGg3Ymltc01GeXotYWx4YnJCZnJXVlZwN0pXN05YZkVlaTM5TE5jdXc?oc=5) (Fri, 04 Dec 2026 19:32:11 GMT)
-- [Stablecoins or a Central Bank Digital Currency? The Future of Money and Payments in the US and Euro Area - MIT Sloan](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRzRhQlNNVTU5cy1MbkNsRmR2TTlTTjJ2b3VXdnV6a19aTkF3OTBNT3BGNFQ2TlZmNGExblY5Q01Zc1FsejExZElwa24wa0RhQzZFaThDcmpWbTJaeHo5b3NHU2UySFVtTVpoMzNMREhVN1V3OVFQSXdjZDQ4azk1Skd4UlJpYzI1bkI2aGVOZzRhdDB2M2huTkhXTWRxbk94NXFMbXFWUVpFY3Q5dFZfbkp2T0tIemdMNk1IVTVxZV9udVFtSFJHdXJoVVFKdWNhVUhBYXZRS3l5SlE?oc=5) (Fri, 04 Dec 2026 19:22:09 GMT)
-- [SIFMA, ISDA and FIA press the Fed to rethink stablecoin capital rules - Crypto Briefing](https://news.google.com/rss/articles/CBMieEFVX3lxTE8wUS13VGNYdWQ2TVROTW5NNndLQmk5bFFPanFOdFBxcE1CNTQ1TUN5NnVQUVh3VFFZeW1wMm1PWEktWFRfcG9LaFJOV0xMZjdadS1PRXAzOFVLTGh1Tjg3NWhsR0k4LXM3bXljcll3eFdFVHQ4Nml5UQ?oc=5) (Fri, 04 Dec 2026 18:36:03 GMT)
-- [Banks Want Stablecoins, But Not The Capital Requirements - Forbes](https://news.google.com/rss/articles/CBMisAFBVV95cUxOLUl1MlFXeFBxWFltVWNSajU0S1RFdGJRZ1NjTFBxS1JsTGVQRVFzZHVEOG1LM3dhRWFSbWdFNDlhVlhNejJxck1YSUxQNS1kb2ZDdkdBbVZfbnE5UmVINGw3SjBaREJEMm9ZeXloazNLam83QkZXM29MV3hRZFRiSUlPNGhabnkyYmxjVVg0dDJsbGxqdTh3ZUxaR2hmM193WkFRd0UzV0hLTHp2d2IyQQ?oc=5) (Fri, 04 Dec 2026 18:28:00 GMT)
+- [NCUA sends final GENIUS Act stablecoin rule to the White House - Crypto Briefing](https://news.google.com/rss/articles/CBMie0FVX3lxTE1wWDJYWkViWmJBSm5oZmVHV2R4UzhPbU81czBRa3FnRzBNMi1KTE9GRTN6b2FEOFB4eDZOTUh0WlNQMUxMTTdtWHhkWVcwb2EtYmIzMi1BSzgtMS03aWZELVc3TFFhRFRFWFNzMDdYZ0pJeElCUTl2LUVRSQ?oc=5) (Sun, 06 Dec 2026 01:57:45 GMT)
+- [This Stablecoin Is Now Worth More Than Ethereum Following the Crypto Crash - 24/7 Wall St.](https://news.google.com/rss/articles/CBMizgFBVV95cUxPaG1USDNQTXdOYjNHdGNPQUNZMldVUXluWWtNYWhJYjRkRGVwVHdMa0lqaWpEZEdLTHp5TUp2bnZZV3VEUVcwc1ZpbDV1T2NKYjlWODQ2MTd2Qm9ZdF9PaTgtVURJNFdpWjQyVUNzVDBVVVZIX3REU3dmX2FydFFoSkxKWDNrVmkwVWxRaXp6R1h3eDdEOWJHczNMT2hiQVpUaXZvQTZUZmNaRkNnNHlVQXktamYtblo5cFNLZnQwV19ONzdkT0VsTUoyOFZ1dw?oc=5) (Sat, 05 Dec 2026 15:01:00 GMT)
+- [Chainalysis Says Generational Shift Could Add $508 Trillion to Annual Stablecoin Volume by 2035 - CCN.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxPYzZNMW4zREJ3SVFYTnp6d0xaTFI1Y21TLVNoZklfQVF3OVFIc09qdm9jLTBmQlV5ekhjTFkwY2c5VWJuMzh6SDZrZzNOU1p2RWljZ28yelVOQms3djNTRWpjam5QOGJsUWVibE9abjZVUmJHMGJnd2RCTEZicEh3bXdVNnNmdmc?oc=5) (Sat, 05 Dec 2026 12:05:08 GMT)
+- [FedNow Goes Global: Payments Week That Reshaped the Rails - FinanceX Magazine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSTBDWW9aRXlLWWZBMk1NbE9BSnptSWhrSmVPRjZxcWxZaDNPdldEMTE3M1R5TTRYUHNwN21JZ0FBaTVMeGQ3WWZ4Z1NIaWxjMVZtXzh1LW9SS292bHVRTmhhWktxS29zYVZRVXF5R1BIR0l2Q093WkZnZ2k5UkRjdWlIMXNLdk1qRjhUbTVDX21DSTByMjJCOFlXQ2NoWTVLX3duamsxMFh0VXFYOWE5VVpiU0E5YlNCQWFBNDdub21QYXo5NmF3c1lCaGtRNEZq?oc=5) (Sat, 05 Dec 2026 09:57:13 GMT)
+- [How Investors Are Reacting To Western Union (WU) Stablecoin Cash Outs - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMijAFBVV95cUxNakRfOE9VYWZHQlk0X3djdVlrd0E3dE5CVGswdTl0dUFTcHRlMnk4djRtS3V0T0wtMnhpUGlPanJDQjh5RFpZeWFrenpyVm5PRFhJcG5LRHJHcG95Tk00U05adzlQWnJRT3pBOFV6TTFJeVl2WG90b2l3cnZpM3hFTDh0bDZJblZiRjNwTg?oc=5) (Sat, 05 Dec 2026 09:12:58 GMT)
 
 <!-- END_dashboard -->
 
