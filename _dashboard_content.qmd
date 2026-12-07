@@ -1,14 +1,14 @@
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-06 05:00:09 (UTC)*
+*Last Updated: 2026-12-07 05:25:46 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$268,405,886,091** | 🔴 -0.10% | 🔴 -0.82% |
+| **$268,904,591,922** | 🟢 +0.19% | 🔴 -0.52% |
 
 ### 📰 Latest News
-- [NCUA sends final GENIUS Act stablecoin rule to the White House - Crypto Briefing](https://news.google.com/rss/articles/CBMie0FVX3lxTE1wWDJYWkViWmJBSm5oZmVHV2R4UzhPbU81czBRa3FnRzBNMi1KTE9GRTN6b2FEOFB4eDZOTUh0WlNQMUxMTTdtWHhkWVcwb2EtYmIzMi1BSzgtMS03aWZELVc3TFFhRFRFWFNzMDdYZ0pJeElCUTl2LUVRSQ?oc=5) (Sun, 06 Dec 2026 01:57:45 GMT)
-- [This Stablecoin Is Now Worth More Than Ethereum Following the Crypto Crash - 24/7 Wall St.](https://news.google.com/rss/articles/CBMizgFBVV95cUxPaG1USDNQTXdOYjNHdGNPQUNZMldVUXluWWtNYWhJYjRkRGVwVHdMa0lqaWpEZEdLTHp5TUp2bnZZV3VEUVcwc1ZpbDV1T2NKYjlWODQ2MTd2Qm9ZdF9PaTgtVURJNFdpWjQyVUNzVDBVVVZIX3REU3dmX2FydFFoSkxKWDNrVmkwVWxRaXp6R1h3eDdEOWJHczNMT2hiQVpUaXZvQTZUZmNaRkNnNHlVQXktamYtblo5cFNLZnQwV19ONzdkT0VsTUoyOFZ1dw?oc=5) (Sat, 05 Dec 2026 15:01:00 GMT)
-- [Chainalysis Says Generational Shift Could Add $508 Trillion to Annual Stablecoin Volume by 2035 - CCN.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxPYzZNMW4zREJ3SVFYTnp6d0xaTFI1Y21TLVNoZklfQVF3OVFIc09qdm9jLTBmQlV5ekhjTFkwY2c5VWJuMzh6SDZrZzNOU1p2RWljZ28yelVOQms3djNTRWpjam5QOGJsUWVibE9abjZVUmJHMGJnd2RCTEZicEh3bXdVNnNmdmc?oc=5) (Sat, 05 Dec 2026 12:05:08 GMT)
-- [FedNow Goes Global: Payments Week That Reshaped the Rails - FinanceX Magazine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSTBDWW9aRXlLWWZBMk1NbE9BSnptSWhrSmVPRjZxcWxZaDNPdldEMTE3M1R5TTRYUHNwN21JZ0FBaTVMeGQ3WWZ4Z1NIaWxjMVZtXzh1LW9SS292bHVRTmhhWktxS29zYVZRVXF5R1BIR0l2Q093WkZnZ2k5UkRjdWlIMXNLdk1qRjhUbTVDX21DSTByMjJCOFlXQ2NoWTVLX3duamsxMFh0VXFYOWE5VVpiU0E5YlNCQWFBNDdub21QYXo5NmF3c1lCaGtRNEZq?oc=5) (Sat, 05 Dec 2026 09:57:13 GMT)
-- [How Investors Are Reacting To Western Union (WU) Stablecoin Cash Outs - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMijAFBVV95cUxNakRfOE9VYWZHQlk0X3djdVlrd0E3dE5CVGswdTl0dUFTcHRlMnk4djRtS3V0T0wtMnhpUGlPanJDQjh5RFpZeWFrenpyVm5PRFhJcG5LRHJHcG95Tk00U05adzlQWnJRT3pBOFV6TTFJeVl2WG90b2l3cnZpM3hFTDh0bDZJblZiRjNwTg?oc=5) (Sat, 05 Dec 2026 09:12:58 GMT)
+- [BIS Says $300 Billion Stablecoin Market Is Mostly Outside US - PYMNTS.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxONENpTExiOU8tOHhtZU4xRzg1dHpsVi15WjdHWjB6QnBUcXNjd1BtMG1VRmFqbXVjUTFOV3M1SmtYQVd3MkFhcHMyVW95aHpWU01RZGotWWhvUC1rY1oyZ0R1emREYzQzXzNYNEFHYnY3WHFYeFcwQlRZbE9MckctNENfelY3VVg0OEdwek0xR01lQTRIUk54VURoRElUd3J5X2p5ckJR?oc=5) (Mon, 07 Dec 2026 01:19:41 GMT)
+- [NCUA Sends Stablecoin Rule To White House As GENIUS Act Deadline Nears - CU Today](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPXzF4eWQ3Nk50c3NxWGktOF9qLXIxX3J3aDdCR2hBYlAtd0lQVjFqUHhtTUpnX2Z6RW0yTk9rQ2pCYWxuODBvTW1WaDZUOTJNZW9vcmxaRlgzT1FyV3Y2TGhtZUZuU1pmOUZ1REVRNS1UTEM5aTh5U0p0T0pJbHJBMmdCVnhzajdXdUFfZG1kbXFLaUtWU2RYTlNZWDR3OUZvMUFHNG5vcjVrZDQ?oc=5) (Sun, 06 Dec 2026 18:36:18 GMT)
+- [Visa (V): A Payments Compounder Adapting to Stablecoins - Yahoo Finance](https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWltYkxXbmZZcEpZTWxIUElmRHNrYTZjT092UHBxSmF1N3Fkd2lXUGduQWxqTDVSbmwtS3Jkd2lVUV9Yc1J2Q0JxYldfa2VkUmo0Rk5Eb1ZQRF90UENkWW9MLTJsdE1JR1RSSFBqTThORzdreWdlOENkYzVvLUV1YVZFMWJGc09nNUpEaDRfNlZ4bmxaQllKUWZlWFl6RWdfeHc?oc=5) (Sun, 06 Dec 2026 15:50:56 GMT)
+- [Stablecoins hit $270B but are under 4% of the $7T T-bill market — analysts say crypto&#x27;s selloff won&#x27;t rattle Treasuries - Yahoo Finance](https://news.google.com/rss/articles/CBMimAFBVV95cUxPSjZQYml1eEZJNTZ1c1NyNUh2Wl9xeGNFMmJhZ2dDTjFJdXN1VTNNaXJHT0V2dV9FcmpqTGxCa0dfRXlNYnlUVFQzUFZYenJGUHJlV0NIeFcxOU9DdnQwMHJ6SlJUQl9UcTJMYlVTNDdicTl0OFRZNlpMeWdlejVfX1VYb2hxdEZXTC1qRUw0QUNEQ2MwYVItTQ?oc=5) (Sun, 06 Dec 2026 10:45:00 GMT)
+- [3 U.S. Financial Stocks Tied To Stablecoin Cash And Treasury Flows - Webull](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFZ3BZY0pPRDl0RFBmZHYxUWpaLWdveVhETGUxUGFxdms2MGUweGVwT0I1QWNVczFDQXEwRWJNZGdpRVU3Wkh0ak5fZjQ2cGgzbXJWRUdlQWw?oc=5) (Sun, 06 Dec 2026 06:33:55 GMT)
