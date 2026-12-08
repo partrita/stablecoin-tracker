@@ -10,11 +10,11 @@
 <!-- START_dashboard -->
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-07 05:25:46 (UTC)*
+*Last Updated: 2026-12-08 09:09:30 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$268,904,591,922** | 🟢 +0.19% | 🔴 -0.52% |
+| **$268,650,586,601** | 🔴 -0.09% | 🔴 -0.32% |
 
 ### 📈 Charts
 | Market Cap History | Market Dominance |
@@ -22,11 +22,11 @@
 | ![History](data/stablecoin_marketcap_plot.png) | ![Dominance](data/stablecoin_dominance_plot.png) |
 
 ### 📰 Latest News
-- [BIS Says $300 Billion Stablecoin Market Is Mostly Outside US - PYMNTS.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxONENpTExiOU8tOHhtZU4xRzg1dHpsVi15WjdHWjB6QnBUcXNjd1BtMG1VRmFqbXVjUTFOV3M1SmtYQVd3MkFhcHMyVW95aHpWU01RZGotWWhvUC1rY1oyZ0R1emREYzQzXzNYNEFHYnY3WHFYeFcwQlRZbE9MckctNENfelY3VVg0OEdwek0xR01lQTRIUk54VURoRElUd3J5X2p5ckJR?oc=5) (Mon, 07 Dec 2026 01:19:41 GMT)
-- [NCUA Sends Stablecoin Rule To White House As GENIUS Act Deadline Nears - CU Today](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPXzF4eWQ3Nk50c3NxWGktOF9qLXIxX3J3aDdCR2hBYlAtd0lQVjFqUHhtTUpnX2Z6RW0yTk9rQ2pCYWxuODBvTW1WaDZUOTJNZW9vcmxaRlgzT1FyV3Y2TGhtZUZuU1pmOUZ1REVRNS1UTEM5aTh5U0p0T0pJbHJBMmdCVnhzajdXdUFfZG1kbXFLaUtWU2RYTlNZWDR3OUZvMUFHNG5vcjVrZDQ?oc=5) (Sun, 06 Dec 2026 18:36:18 GMT)
-- [Visa (V): A Payments Compounder Adapting to Stablecoins - Yahoo Finance](https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWltYkxXbmZZcEpZTWxIUElmRHNrYTZjT092UHBxSmF1N3Fkd2lXUGduQWxqTDVSbmwtS3Jkd2lVUV9Yc1J2Q0JxYldfa2VkUmo0Rk5Eb1ZQRF90UENkWW9MLTJsdE1JR1RSSFBqTThORzdreWdlOENkYzVvLUV1YVZFMWJGc09nNUpEaDRfNlZ4bmxaQllKUWZlWFl6RWdfeHc?oc=5) (Sun, 06 Dec 2026 15:50:56 GMT)
-- [Stablecoins hit $270B but are under 4% of the $7T T-bill market — analysts say crypto&#x27;s selloff won&#x27;t rattle Treasuries - Yahoo Finance](https://news.google.com/rss/articles/CBMimAFBVV95cUxPSjZQYml1eEZJNTZ1c1NyNUh2Wl9xeGNFMmJhZ2dDTjFJdXN1VTNNaXJHT0V2dV9FcmpqTGxCa0dfRXlNYnlUVFQzUFZYenJGUHJlV0NIeFcxOU9DdnQwMHJ6SlJUQl9UcTJMYlVTNDdicTl0OFRZNlpMeWdlejVfX1VYb2hxdEZXTC1qRUw0QUNEQ2MwYVItTQ?oc=5) (Sun, 06 Dec 2026 10:45:00 GMT)
-- [3 U.S. Financial Stocks Tied To Stablecoin Cash And Treasury Flows - Webull](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFZ3BZY0pPRDl0RFBmZHYxUWpaLWdveVhETGUxUGFxdms2MGUweGVwT0I1QWNVczFDQXEwRWJNZGdpRVU3Wkh0ak5fZjQ2cGgzbXJWRUdlQWw?oc=5) (Sun, 06 Dec 2026 06:33:55 GMT)
+- [ICE Futures U.S Files to Accept Stablecoin as Collateral - Markets Media](https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTloeVdRMjVIa0lTUWFvUEt2Ql84NjFzaGJ1SVJneUM5dnp0QlFXTnk0QTV1S0pCOTJkR1JQVDRMMnFrRWNBalBDalZsbkNpdGNld1ItNG9PVmdKSU51ZmJjWGZ2ME82NEpFTmNFbGhIakZKcEQ2MWdUakpfZWdpd0FmeHJpRmxiYUY3VUJnTQ?oc=5) (Tue, 08 Dec 2026 09:00:00 GMT)
+- [DCS and ONEstore Global Launch Stablecoin Payments for Gamers in 122 Countries - FF News](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdGh2R05rLVI0SDUySk14Q0I4Z1I3Q2puNV94akRqeXVqQXdVMkVEZDZ4RUZLdzEzQS1HSG5GdzR5OGhuSmdYenNGUFl4b1BDQkJUMlFLQ3ZsYmVfU0lhd0J3T1RFUWZWN0hhaWpXcUpUa3d6T2tlQUdMWlN1eWx5OTliMFVidXVMMi1JUXVaQUVwanFESHc?oc=5) (Tue, 08 Dec 2026 02:24:43 GMT)
+- [$5 Million Just To Get Started: Two Big Questions Loom For CUs As NCUA Finalizes Stablecoin Rules - CUToday](https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1RIdnNZMnNBbU9sVXExcXc5RHdmLWdmamhoNm13cVpQWUc4R2RzRGxnNms3UTlSUjZKN0FzLVdWUzRsVURBY1haeHZFMXQzQ2djdVN0dGlrSGk5UWwwU19kVHJTZzlGeHpOdm91M09BM2ZWRm92SUpUa19xck1ndzJucDNBZFlxZ2J3dGg0QXFIN2xVNEU3M2J6UmU2eDA3Zl8zVEotYXZaeUhUdF9qVFNDbnFTY2hydFo5dFlEWU8xbXRaNmMwSnR6aUI?oc=5) (Mon, 07 Dec 2026 23:31:24 GMT)
+- [NCUA final GENIUS Act stablecoin rule enters OIRA review - Cryptonews](https://news.google.com/rss/articles/CBMihgFBVV95cUxQaU5HOW5sVzJEOC0yYVpRMV9rTGdPMlFnd3hMSU5fWDRnV25rVjd6U1U2MDR4aTdOQ0swOHRUcVpBeGU2cUVXU1hfRXFNaGdCZlZOLW9lS1BSWlBZanctMUtjM1ZWdjlnMVZ3RWtvVTJuUGI0WVdXSm9lS2Rkb0ZjNjR1ZXpDQQ?oc=5) (Mon, 07 Dec 2026 22:19:22 GMT)
+- [NCUA sends final GENIUS Act stablecoin rule to White House for review - Yahoo Finance](https://news.google.com/rss/articles/CBMilwFBVV95cUxOb0UyM19lVnpJTzZRenRQeHBZbHBQWHUya1M2NUVqR3lQVHFxNzV6Y2l3WGdDa2tjYy1yaUtiaHg4aU5xdHJUWENmNXJVSVA0a2hIcWQ3MmVzWi1ydXg4ZE53YXhhVThSWkdiX3R4YW5SSkJzalg2NW9rSmI4NEdMUXVJb3BGc2xjVUdJN1p0MTZnQ0FjeTFJ?oc=5) (Mon, 07 Dec 2026 22:19:22 GMT)
 
 <!-- END_dashboard -->
 
