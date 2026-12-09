@@ -1,14 +1,14 @@
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-08 09:09:30 (UTC)*
+*Last Updated: 2026-12-09 08:45:31 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$268,650,586,601** | 🔴 -0.09% | 🔴 -0.32% |
+| **$268,845,282,165** | 🟢 +0.07% | 🔴 -0.35% |
 
 ### 📰 Latest News
-- [ICE Futures U.S Files to Accept Stablecoin as Collateral - Markets Media](https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTloeVdRMjVIa0lTUWFvUEt2Ql84NjFzaGJ1SVJneUM5dnp0QlFXTnk0QTV1S0pCOTJkR1JQVDRMMnFrRWNBalBDalZsbkNpdGNld1ItNG9PVmdKSU51ZmJjWGZ2ME82NEpFTmNFbGhIakZKcEQ2MWdUakpfZWdpd0FmeHJpRmxiYUY3VUJnTQ?oc=5) (Tue, 08 Dec 2026 09:00:00 GMT)
-- [DCS and ONEstore Global Launch Stablecoin Payments for Gamers in 122 Countries - FF News](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdGh2R05rLVI0SDUySk14Q0I4Z1I3Q2puNV94akRqeXVqQXdVMkVEZDZ4RUZLdzEzQS1HSG5GdzR5OGhuSmdYenNGUFl4b1BDQkJUMlFLQ3ZsYmVfU0lhd0J3T1RFUWZWN0hhaWpXcUpUa3d6T2tlQUdMWlN1eWx5OTliMFVidXVMMi1JUXVaQUVwanFESHc?oc=5) (Tue, 08 Dec 2026 02:24:43 GMT)
-- [$5 Million Just To Get Started: Two Big Questions Loom For CUs As NCUA Finalizes Stablecoin Rules - CUToday](https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1RIdnNZMnNBbU9sVXExcXc5RHdmLWdmamhoNm13cVpQWUc4R2RzRGxnNms3UTlSUjZKN0FzLVdWUzRsVURBY1haeHZFMXQzQ2djdVN0dGlrSGk5UWwwU19kVHJTZzlGeHpOdm91M09BM2ZWRm92SUpUa19xck1ndzJucDNBZFlxZ2J3dGg0QXFIN2xVNEU3M2J6UmU2eDA3Zl8zVEotYXZaeUhUdF9qVFNDbnFTY2hydFo5dFlEWU8xbXRaNmMwSnR6aUI?oc=5) (Mon, 07 Dec 2026 23:31:24 GMT)
-- [NCUA final GENIUS Act stablecoin rule enters OIRA review - Cryptonews](https://news.google.com/rss/articles/CBMihgFBVV95cUxQaU5HOW5sVzJEOC0yYVpRMV9rTGdPMlFnd3hMSU5fWDRnV25rVjd6U1U2MDR4aTdOQ0swOHRUcVpBeGU2cUVXU1hfRXFNaGdCZlZOLW9lS1BSWlBZanctMUtjM1ZWdjlnMVZ3RWtvVTJuUGI0WVdXSm9lS2Rkb0ZjNjR1ZXpDQQ?oc=5) (Mon, 07 Dec 2026 22:19:22 GMT)
-- [NCUA sends final GENIUS Act stablecoin rule to White House for review - Yahoo Finance](https://news.google.com/rss/articles/CBMilwFBVV95cUxOb0UyM19lVnpJTzZRenRQeHBZbHBQWHUya1M2NUVqR3lQVHFxNzV6Y2l3WGdDa2tjYy1yaUtiaHg4aU5xdHJUWENmNXJVSVA0a2hIcWQ3MmVzWi1ydXg4ZE53YXhhVThSWkdiX3R4YW5SSkJzalg2NW9rSmI4NEdMUXVJb3BGc2xjVUdJN1p0MTZnQ0FjeTFJ?oc=5) (Mon, 07 Dec 2026 22:19:22 GMT)
+- [Qivalis Launches EURqi Stablecoin on Ethereum Backed by 37 European Banks - FF News](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wS0VRb2JiUHFNUEZKZzZ3cmFqMEJnb0VJZ1JqMEJkaXFpczQ1TmRtbmJuMFFfcUVrTTJidEdaYXlScEo2bWhKUF90YXRYUEFURTdIUWRGZjJuQ0U?oc=5) (Wed, 09 Dec 2026 08:41:39 GMT)
+- [Stablecoins and the GENIUS Act: Lessons from monetary history - CEPR](https://news.google.com/rss/articles/CBMiigFBVV95cUxOLUhibW1NcmJSU1lIeElBVzNMaWQ0TUFDN2tVcC1pTDF4XzNtNjRweU9aekdhWVBFdW9sbEY5cmJfMy0tODRKdFNCbW5LU1RNRDJ3SUZMbnNENzNCaHQ1ZkE3amN1Q1N0cThhU3dXVF80U0xJNkdSWmxMRmdpU3JmdUhSaTA0VFp4MXc?oc=5) (Wed, 09 Dec 2026 00:33:32 GMT)
+- [Stablecoin Development Corporation Announces $15 Million Share Repurchase Program - TradingView](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPM1RteWl5Ymh2UktWR09sNkV5d1h0dHhCT3ktODZacmx0bkRmV29GZnlmNGQweDJRMlA0MEdiTF9oVFlKMW5Edl9tOEd4UjJUZHFOSzNRQko1MXlXeXA3OFJXRUREREFjUTdhSUZ0S01IS2ZoOXQxTDhQUnp6WUd4Vk1rb2k1UUdNQ0VTeExOcWdWLXA5Z3ZwZjFucmstcEpDbkxHcmFlREl0VXlNMC1Wc0hHUUtnMDBmVDNuSW5UOVpZc0xuTlI5cVlYY2M4T3BLNWhHNUtBLVItV1pqeTVtTnh5QWQ?oc=5) (Tue, 08 Dec 2026 23:34:14 GMT)
+- [Continuum and Velocity Partner to Launch 24/7 Stablecoin Settlement for Global Enterprise Merchants - FF News](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVlY2T0JsRXhkbFRJZ2hWY3g3RFd3cmpaeWpSbFFYQW4xVExrQk5KRlNBTlpqRnJ0Vjd1TllKM2E2ZW41Njd4LUlOSlVSbGZ1b3FmZmtEVUVGT2FBb3FsRURlb3NuYS01aDcxSTU4eUV1dk5RTEhLdFQyeUNGVEYtUFlYdjFLVVBVRXZ1WVphZHdCY1c1WkxHa0dvb3lEb3dsQzVDSA?oc=5) (Tue, 08 Dec 2026 22:31:32 GMT)
+- [DCUC Asks NCUA To Add A &#x27;No Activity&#x27; Option To Stablecoin Reporting - CUToday](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdVVfdmFtMjFqc0ZMSi13TW9tY0JuM3FvN21jYWFmN1F2RXZTZTh1TktIb1BOWmFPQ3hsNEw0d21tVGZQa0J0X05KWlJkQTQ5UzhlNFFkanlZNk5UX2hYOElhU0xOUHB5SHR4RFZONUhZZjAzWFJTWmh1YU8wNDAzYjZ3c09hYzM4WGtHMDA4djk2SWY0dkZVZkRhV2c1UUEwVU1QNl93?oc=5) (Tue, 08 Dec 2026 21:56:31 GMT)
