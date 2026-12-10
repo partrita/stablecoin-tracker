@@ -10,11 +10,11 @@
 <!-- START_dashboard -->
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-09 08:45:31 (UTC)*
+*Last Updated: 2026-12-10 12:15:09 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$268,845,282,165** | 🟢 +0.07% | 🔴 -0.35% |
+| **$269,312,377,946** | 🟢 +0.17% | 🟢 +0.11% |
 
 ### 📈 Charts
 | Market Cap History | Market Dominance |
@@ -22,11 +22,11 @@
 | ![History](data/stablecoin_marketcap_plot.png) | ![Dominance](data/stablecoin_dominance_plot.png) |
 
 ### 📰 Latest News
-- [Qivalis Launches EURqi Stablecoin on Ethereum Backed by 37 European Banks - FF News](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wS0VRb2JiUHFNUEZKZzZ3cmFqMEJnb0VJZ1JqMEJkaXFpczQ1TmRtbmJuMFFfcUVrTTJidEdaYXlScEo2bWhKUF90YXRYUEFURTdIUWRGZjJuQ0U?oc=5) (Wed, 09 Dec 2026 08:41:39 GMT)
-- [Stablecoins and the GENIUS Act: Lessons from monetary history - CEPR](https://news.google.com/rss/articles/CBMiigFBVV95cUxOLUhibW1NcmJSU1lIeElBVzNMaWQ0TUFDN2tVcC1pTDF4XzNtNjRweU9aekdhWVBFdW9sbEY5cmJfMy0tODRKdFNCbW5LU1RNRDJ3SUZMbnNENzNCaHQ1ZkE3amN1Q1N0cThhU3dXVF80U0xJNkdSWmxMRmdpU3JmdUhSaTA0VFp4MXc?oc=5) (Wed, 09 Dec 2026 00:33:32 GMT)
-- [Stablecoin Development Corporation Announces $15 Million Share Repurchase Program - TradingView](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPM1RteWl5Ymh2UktWR09sNkV5d1h0dHhCT3ktODZacmx0bkRmV29GZnlmNGQweDJRMlA0MEdiTF9oVFlKMW5Edl9tOEd4UjJUZHFOSzNRQko1MXlXeXA3OFJXRUREREFjUTdhSUZ0S01IS2ZoOXQxTDhQUnp6WUd4Vk1rb2k1UUdNQ0VTeExOcWdWLXA5Z3ZwZjFucmstcEpDbkxHcmFlREl0VXlNMC1Wc0hHUUtnMDBmVDNuSW5UOVpZc0xuTlI5cVlYY2M4T3BLNWhHNUtBLVItV1pqeTVtTnh5QWQ?oc=5) (Tue, 08 Dec 2026 23:34:14 GMT)
-- [Continuum and Velocity Partner to Launch 24/7 Stablecoin Settlement for Global Enterprise Merchants - FF News](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVlY2T0JsRXhkbFRJZ2hWY3g3RFd3cmpaeWpSbFFYQW4xVExrQk5KRlNBTlpqRnJ0Vjd1TllKM2E2ZW41Njd4LUlOSlVSbGZ1b3FmZmtEVUVGT2FBb3FsRURlb3NuYS01aDcxSTU4eUV1dk5RTEhLdFQyeUNGVEYtUFlYdjFLVVBVRXZ1WVphZHdCY1c1WkxHa0dvb3lEb3dsQzVDSA?oc=5) (Tue, 08 Dec 2026 22:31:32 GMT)
-- [DCUC Asks NCUA To Add A &#x27;No Activity&#x27; Option To Stablecoin Reporting - CUToday](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdVVfdmFtMjFqc0ZMSi13TW9tY0JuM3FvN21jYWFmN1F2RXZTZTh1TktIb1BOWmFPQ3hsNEw0d21tVGZQa0J0X05KWlJkQTQ5UzhlNFFkanlZNk5UX2hYOElhU0xOUHB5SHR4RFZONUhZZjAzWFJTWmh1YU8wNDAzYjZ3c09hYzM4WGtHMDA4djk2SWY0dkZVZkRhV2c1UUEwVU1QNl93?oc=5) (Tue, 08 Dec 2026 21:56:31 GMT)
+- [Tempo’s stablecoin market cap tops $1 billion, nearly 30x its June level - Crypto Briefing](https://news.google.com/rss/articles/CBMiekFVX3lxTE1TUHRsMm9FSzJoMFk3VW03ZVJiemk5S20wUFA5dEpaN2xiSDRWaFExaFZNSzNBcUtCeTQ3VUNYU0FpZGpvSjVzakF2Y3ZJdV9vQVNCd09fb3BGSUJmR0xsekYyNWhqRk5pRUZmNVlmZVNySnZVSjRMejZ3?oc=5) (Thu, 10 Dec 2026 10:30:33 GMT)
+- [VEON and Fuze Finance explore stablecoin-based cross-border payments - IBS Intelligence](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZWVrT3VIbUh0cUdPVGVRcGVxZDlBbWlGUFZuV2l2bnp6Q0tVTFYwd214QzFrX2o0bm9EYWF0OUlUZmkyWFV1eWtPaFNiaWRGMlBGVHhEeVQ0WjVubjVYM0dIQVdJd3Z4Q01jc2pFY3RfNDJuZHR2U1ZXdHRBTlB0VHJwYURYYTRkUjIyeGFza2ozUmVwSWxtaDQ5Qkl2MGxwbDltZ1VaTV81V3c?oc=5) (Thu, 10 Dec 2026 09:55:37 GMT)
+- [Can New Financial Rules Protect Workers? Why Measuring Actual Delivery Matters - The Fulcrum](https://news.google.com/rss/articles/CBMifkFVX3lxTE15MXdmdVlVRjJZR1RSdkxoU1ZjWEM1MkFSZ0pLbU8waVRudHdULThXSW4tb2lTVjZrXzhrYV9neXo5Tmx1QkhPaTNtTVVDZnVTX3lGc1JZVFVEc3RWQ1E4VEJJaU5kOTlrNWowYWtVcEQwQ0ktS2hQLVQtNHphZw?oc=5) (Thu, 10 Dec 2026 06:12:54 GMT)
+- [Why the Fed&#x27;s Latest Rate Hike Is a Pay Rise for Stablecoin Issuers: By Jason Fullam - Finextra Research](https://news.google.com/rss/articles/CBMirgFBVV95cUxNLXhSQjhtSWZBLWFXTjAxYVlSOURJZFZ1XzVpdWZIem1KbXhrOVFFZnhDNUx1UWVVTDRhVWNLT1VYdUIxZjI4UXJ3LTZHeTdmMFBTNTAtWlRoaEhjWDV1dDFLNVhUSWlsbHN6YWZKUlVwVjFvQmhUU18zU1JjbFF2Nl91c25kSmZVTDhIeVZROFRjc2tHcFBpMklwZjdqSTl3eVZJTmlvaDl6bUNaa3c?oc=5) (Thu, 10 Dec 2026 04:31:15 GMT)
+- [Stripe Widens Stablecoin-to-Bank Payouts to 51 Currencies, Taking On Circle and Visa - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE80MEFEdkVHNHI4Y3phYVdqc2dpUG50T3ZaOFcxTUJ5NHNmcVhNUDV2eU5zWE5iM0c3ajNDMWZIcGZlcHRZbmZHTDk1WUFDblltNUxPOHdjUFNqb3VwcU54czdZVTd6OVpYcE1XVXpHQTFYNGczNlE?oc=5) (Thu, 10 Dec 2026 01:25:00 GMT)
 
 <!-- END_dashboard -->
 
