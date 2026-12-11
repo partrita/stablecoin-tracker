@@ -1,14 +1,14 @@
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-10 12:15:09 (UTC)*
+*Last Updated: 2026-12-11 12:58:01 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$269,312,377,946** | 🟢 +0.17% | 🟢 +0.11% |
+| **$269,058,781,504** | 🔴 -0.09% | 🟢 +0.31% |
 
 ### 📰 Latest News
-- [Tempo’s stablecoin market cap tops $1 billion, nearly 30x its June level - Crypto Briefing](https://news.google.com/rss/articles/CBMiekFVX3lxTE1TUHRsMm9FSzJoMFk3VW03ZVJiemk5S20wUFA5dEpaN2xiSDRWaFExaFZNSzNBcUtCeTQ3VUNYU0FpZGpvSjVzakF2Y3ZJdV9vQVNCd09fb3BGSUJmR0xsekYyNWhqRk5pRUZmNVlmZVNySnZVSjRMejZ3?oc=5) (Thu, 10 Dec 2026 10:30:33 GMT)
-- [VEON and Fuze Finance explore stablecoin-based cross-border payments - IBS Intelligence](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZWVrT3VIbUh0cUdPVGVRcGVxZDlBbWlGUFZuV2l2bnp6Q0tVTFYwd214QzFrX2o0bm9EYWF0OUlUZmkyWFV1eWtPaFNiaWRGMlBGVHhEeVQ0WjVubjVYM0dIQVdJd3Z4Q01jc2pFY3RfNDJuZHR2U1ZXdHRBTlB0VHJwYURYYTRkUjIyeGFza2ozUmVwSWxtaDQ5Qkl2MGxwbDltZ1VaTV81V3c?oc=5) (Thu, 10 Dec 2026 09:55:37 GMT)
-- [Can New Financial Rules Protect Workers? Why Measuring Actual Delivery Matters - The Fulcrum](https://news.google.com/rss/articles/CBMifkFVX3lxTE15MXdmdVlVRjJZR1RSdkxoU1ZjWEM1MkFSZ0pLbU8waVRudHdULThXSW4tb2lTVjZrXzhrYV9neXo5Tmx1QkhPaTNtTVVDZnVTX3lGc1JZVFVEc3RWQ1E4VEJJaU5kOTlrNWowYWtVcEQwQ0ktS2hQLVQtNHphZw?oc=5) (Thu, 10 Dec 2026 06:12:54 GMT)
-- [Why the Fed&#x27;s Latest Rate Hike Is a Pay Rise for Stablecoin Issuers: By Jason Fullam - Finextra Research](https://news.google.com/rss/articles/CBMirgFBVV95cUxNLXhSQjhtSWZBLWFXTjAxYVlSOURJZFZ1XzVpdWZIem1KbXhrOVFFZnhDNUx1UWVVTDRhVWNLT1VYdUIxZjI4UXJ3LTZHeTdmMFBTNTAtWlRoaEhjWDV1dDFLNVhUSWlsbHN6YWZKUlVwVjFvQmhUU18zU1JjbFF2Nl91c25kSmZVTDhIeVZROFRjc2tHcFBpMklwZjdqSTl3eVZJTmlvaDl6bUNaa3c?oc=5) (Thu, 10 Dec 2026 04:31:15 GMT)
-- [Stripe Widens Stablecoin-to-Bank Payouts to 51 Currencies, Taking On Circle and Visa - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE80MEFEdkVHNHI4Y3phYVdqc2dpUG50T3ZaOFcxTUJ5NHNmcVhNUDV2eU5zWE5iM0c3ajNDMWZIcGZlcHRZbmZHTDk1WUFDblltNUxPOHdjUFNqb3VwcU54czdZVTd6OVpYcE1XVXpHQTFYNGczNlE?oc=5) (Thu, 10 Dec 2026 01:25:00 GMT)
+- [MetaMask brings stablecoin pay to Brazil and the US - The Paypers](https://news.google.com/rss/articles/CBMiswFBVV95cUxONVpTZUFxQlhRSEE1cFBQX0tlVlpWa28yRzNKalZ4WkJLQVVaR1FCa2JpYkxsZkh2bXJJc0pBTW9weHNaTjRYVjg3Q05UMEhRMU9kaUdadVNuQnBQZ2RscWVmUlhpN2tpWHpQQmRTV3pWTkdtZ3hMM21nczFOdjV4dWhqTDBvSTY4S3NTUDl5MWprOUVoMTNnRG90MmhUeUFCcmdHOUdMcEw2Y3l6c3k4TlBfZw?oc=5) (Fri, 11 Dec 2026 12:23:51 GMT)
+- [NOWPayments + Glassnode: The State of Crypto Payouts - Glassnode Research](https://news.google.com/rss/articles/CBMigwFBVV95cUxQU0pHc0gxUE5FazA5bmVBTDhjdkJYRzdEYm5ScDdGUDZ5aGRUSjRjc3dMZkRLTThUZ2JCQWJHMGZRcDBIcV9QaTgwNkZNaGItbWU5cURSQzZyMEpxRW9NZTFPR25idGpRdGVFVlJ6LW9nLXBkWjFmbmF1VEx5aDR6TmtKYw?oc=5) (Fri, 11 Dec 2026 11:31:55 GMT)
+- [FDIC board approves final rule implementing GENIUS Act for payment stablecoins - The Block](https://news.google.com/rss/articles/CBMioAFBVV95cUxQLUNNanRTSnZfdjVKcnlSWGtnZGNwbVZweFI4eWl2YzYzT1l2WlpFZjVuSlJEeS1VTmdMZUpGUW8wR2xORndGcWtKY2dsVW9kbUV1eDk2c05OMFM0dDFBY0tHUWdPalpJR01HUXRkQkpacFNtV3cwYU45VURPcTVvNUxGajdHVnZpQ18wbWhUcThrMGYwa3pKcEZCT1FycmRI?oc=5) (Fri, 11 Dec 2026 09:10:00 GMT)
+- [FDIC approves GENIUS Act rules for stablecoin issuers - Digital Watch Observatory](https://news.google.com/rss/articles/CBMiakFVX3lxTE9GbjJRV0JGM19Fbm55eTZJOEluQXNPUmd4U3VIcEJGR2l3SDZtbW9PT09TaVpfckJhRVNxQllZMXZLVlVKa1BtckJpZ3RTUTVCSTdnZzJkMkN4TFpFempyaWZuZTQ1TG9RSlE?oc=5) (Fri, 11 Dec 2026 09:09:00 GMT)
+- [FDIC Finalizes GENIUS Act Rule For Bank-Subsidiary Stablecoin Issuers - Legal 500](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMXp3M3ZvX1R1M3daWXVuN1J4MG5kdHRfYTAwVnFXY0Y4UGwzRXBDRmcxSGQtODBfcnFnTlBiSUNtVEIzdVBkVC13T1dFeHZTcW56dUJHdENfQkdnRXNlRDhKV0JlVVJTNXFoZWY5cEx6cEU2SGNHT2lPSEhFXzhleVpYSTA3cDVCWGtIZUJBdkJOWEI3aVg4azkwQUMwXzJURVp1OVJVeW92c2V3Mi0zV2JjN0VZcnpudlZ0aUFaQ21aQXVac3phQ0tBRktOOE5EMHRrZElUcjg?oc=5) (Fri, 11 Dec 2026 09:03:42 GMT)
