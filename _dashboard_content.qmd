@@ -1,14 +1,14 @@
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-11 12:58:01 (UTC)*
+*Last Updated: 2026-12-12 13:05:31 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$269,058,781,504** | 🔴 -0.09% | 🟢 +0.31% |
+| **$269,358,441,811** | 🟢 +0.11% | 🟢 +0.26% |
 
 ### 📰 Latest News
-- [MetaMask brings stablecoin pay to Brazil and the US - The Paypers](https://news.google.com/rss/articles/CBMiswFBVV95cUxONVpTZUFxQlhRSEE1cFBQX0tlVlpWa28yRzNKalZ4WkJLQVVaR1FCa2JpYkxsZkh2bXJJc0pBTW9weHNaTjRYVjg3Q05UMEhRMU9kaUdadVNuQnBQZ2RscWVmUlhpN2tpWHpQQmRTV3pWTkdtZ3hMM21nczFOdjV4dWhqTDBvSTY4S3NTUDl5MWprOUVoMTNnRG90MmhUeUFCcmdHOUdMcEw2Y3l6c3k4TlBfZw?oc=5) (Fri, 11 Dec 2026 12:23:51 GMT)
-- [NOWPayments + Glassnode: The State of Crypto Payouts - Glassnode Research](https://news.google.com/rss/articles/CBMigwFBVV95cUxQU0pHc0gxUE5FazA5bmVBTDhjdkJYRzdEYm5ScDdGUDZ5aGRUSjRjc3dMZkRLTThUZ2JCQWJHMGZRcDBIcV9QaTgwNkZNaGItbWU5cURSQzZyMEpxRW9NZTFPR25idGpRdGVFVlJ6LW9nLXBkWjFmbmF1VEx5aDR6TmtKYw?oc=5) (Fri, 11 Dec 2026 11:31:55 GMT)
-- [FDIC board approves final rule implementing GENIUS Act for payment stablecoins - The Block](https://news.google.com/rss/articles/CBMioAFBVV95cUxQLUNNanRTSnZfdjVKcnlSWGtnZGNwbVZweFI4eWl2YzYzT1l2WlpFZjVuSlJEeS1VTmdMZUpGUW8wR2xORndGcWtKY2dsVW9kbUV1eDk2c05OMFM0dDFBY0tHUWdPalpJR01HUXRkQkpacFNtV3cwYU45VURPcTVvNUxGajdHVnZpQ18wbWhUcThrMGYwa3pKcEZCT1FycmRI?oc=5) (Fri, 11 Dec 2026 09:10:00 GMT)
-- [FDIC approves GENIUS Act rules for stablecoin issuers - Digital Watch Observatory](https://news.google.com/rss/articles/CBMiakFVX3lxTE9GbjJRV0JGM19Fbm55eTZJOEluQXNPUmd4U3VIcEJGR2l3SDZtbW9PT09TaVpfckJhRVNxQllZMXZLVlVKa1BtckJpZ3RTUTVCSTdnZzJkMkN4TFpFempyaWZuZTQ1TG9RSlE?oc=5) (Fri, 11 Dec 2026 09:09:00 GMT)
-- [FDIC Finalizes GENIUS Act Rule For Bank-Subsidiary Stablecoin Issuers - Legal 500](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMXp3M3ZvX1R1M3daWXVuN1J4MG5kdHRfYTAwVnFXY0Y4UGwzRXBDRmcxSGQtODBfcnFnTlBiSUNtVEIzdVBkVC13T1dFeHZTcW56dUJHdENfQkdnRXNlRDhKV0JlVVJTNXFoZWY5cEx6cEU2SGNHT2lPSEhFXzhleVpYSTA3cDVCWGtIZUJBdkJOWEI3aVg4azkwQUMwXzJURVp1OVJVeW92c2V3Mi0zV2JjN0VZcnpudlZ0aUFaQ21aQXVac3phQ0tBRktOOE5EMHRrZElUcjg?oc=5) (Fri, 11 Dec 2026 09:03:42 GMT)
+- [Stablecoin Payments Could Match Visa and Mastercard’s Transaction Count by 2033 - CCN.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE1pV3pxMk1odG1iZ184X053YUhtMGFUYldpNWkyRlBFNGI2UXRTVEM5eERSV1Y4Z2VjQ1FHTVBvV1ZpcjVlY3pfNUh3THJvVzFmTlQ2RVFnQ2NFb01mRXdQaW9wU1REWFoxanFsbkFwY0tWQ2R0NUtmZkhlQ3o2QQ?oc=5) (Sat, 12 Dec 2026 13:02:17 GMT)
+- [FINANCIAL INTERMEDIARIES—FDIC adopts GENIUS Act rules and reporting forms for PPSIs - VitalLaw.com](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQM0k3b3pPYXRZQl9aSDQ0NTZrZUNwc25tZ2UzM0FBUFhqUzdIakx6eVRWczc4QVJEY0Y0Sk5RMWtLZWIzZnZaS1F6OEtaQ2tFdzlYTU9DeVVNV1JMMU1wTXRWNkFjbm9hMm5kSzh1cE43TnR0TVVSWGVXbGRrRnJtWi1iV3BBQ1pjUVE4WU5KV2EyT0ZwWlpJYXBPU25JQXpydlhoOFVVa2NVVWdRS0h0TVlxUHp1eThPaUE4dWRDbjRQU01QOVJ6bDVGbVlYcTVMX1NJYnJQMVI2c24xYkJEdF9BZDZtUQ?oc=5) (Sat, 12 Dec 2026 06:50:57 GMT)
+- [FDIC Finalizes Stablecoin Rule With $5 Million Floor - The Defiant](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQmEyanlKYjEzX2hlUnUzWVd5SmdxanlyMW91N1RCbldpclJZdkRndW1aNmJQclNyUXJpMmxCM19HVEZvYWZwUFNLZVJlLUNJSE0zQXBQRjdRay10UFktTEN1NGtHYkpYVmFIMjRrMWFVM2M5T1FVSG56RlpwR0ZOWDJLNnNhWEh6bGFHX01oY011azBOeERKaw?oc=5) (Sat, 12 Dec 2026 02:51:31 GMT)
+- [Trybit Removes the Minimum for Auto Stablecoin Conversion and Expands White Label Checkout Options for Online Businesses - www.entrepreneur.com](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOGJrNTJyWFdNWE9aYWdEQUJKa1ZlNjVEal9KQUxENlZBWGVZclFzRHFqNElsT3FSM05feFZWUndXVWtUTTFDd3JvRE1iQTkzNnZvajhZSnlpdEpxMjJrNkw1dWQ3Q2dHbHpHSVdmMF9oTnAxZjhaWUR0R2Q3elIzc0FwQ1g5N0FaVU9PQVhhbG8wYmJUNlhRSkhJVDEwS1ZGZk10UUNOS2pkNWhFT2VOODZIczY3U09DdlAxNmlPMm1PR0NXaTEzSFVoWUh1eWdpNk1leFBHZkNsYUxhLWt1a1RQM19yaTJaRlpuVkJmNDVMd3dVWHc?oc=5) (Fri, 11 Dec 2026 19:28:41 GMT)
+- [FDIC finalizes stablecoin rules with lighter touch than OCC - Ledger Insights](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUWdROEFuN2k2SkFyd1Z1MHpwU3pzMm1yckh0clpoQnAzNWVrclh3ZzE4d20xWDhmYllHbUFwS0JRZ2ZQbkcwR1lHcnF4dm5mSEFKNWgtbW9tY2NTSVZ0UlpiOXBMX0JDWk5OMnRLM1JzRWNIMm5ud3FjZ3lNVDZqRzhLU1BvSWRYbWxhREw0N01SenR5THc?oc=5) (Fri, 11 Dec 2026 18:19:36 GMT)
