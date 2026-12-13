@@ -10,11 +10,11 @@
 <!-- START_dashboard -->
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-12 13:05:31 (UTC)*
+*Last Updated: 2026-12-13 10:57:43 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$269,358,441,811** | 🟢 +0.11% | 🟢 +0.26% |
+| **$269,357,625,742** | 🔴 -0.00% | 🟢 +0.35% |
 
 ### 📈 Charts
 | Market Cap History | Market Dominance |
@@ -22,11 +22,11 @@
 | ![History](data/stablecoin_marketcap_plot.png) | ![Dominance](data/stablecoin_dominance_plot.png) |
 
 ### 📰 Latest News
-- [Stablecoin Payments Could Match Visa and Mastercard’s Transaction Count by 2033 - CCN.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE1pV3pxMk1odG1iZ184X053YUhtMGFUYldpNWkyRlBFNGI2UXRTVEM5eERSV1Y4Z2VjQ1FHTVBvV1ZpcjVlY3pfNUh3THJvVzFmTlQ2RVFnQ2NFb01mRXdQaW9wU1REWFoxanFsbkFwY0tWQ2R0NUtmZkhlQ3o2QQ?oc=5) (Sat, 12 Dec 2026 13:02:17 GMT)
-- [FINANCIAL INTERMEDIARIES—FDIC adopts GENIUS Act rules and reporting forms for PPSIs - VitalLaw.com](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQM0k3b3pPYXRZQl9aSDQ0NTZrZUNwc25tZ2UzM0FBUFhqUzdIakx6eVRWczc4QVJEY0Y0Sk5RMWtLZWIzZnZaS1F6OEtaQ2tFdzlYTU9DeVVNV1JMMU1wTXRWNkFjbm9hMm5kSzh1cE43TnR0TVVSWGVXbGRrRnJtWi1iV3BBQ1pjUVE4WU5KV2EyT0ZwWlpJYXBPU25JQXpydlhoOFVVa2NVVWdRS0h0TVlxUHp1eThPaUE4dWRDbjRQU01QOVJ6bDVGbVlYcTVMX1NJYnJQMVI2c24xYkJEdF9BZDZtUQ?oc=5) (Sat, 12 Dec 2026 06:50:57 GMT)
-- [FDIC Finalizes Stablecoin Rule With $5 Million Floor - The Defiant](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQmEyanlKYjEzX2hlUnUzWVd5SmdxanlyMW91N1RCbldpclJZdkRndW1aNmJQclNyUXJpMmxCM19HVEZvYWZwUFNLZVJlLUNJSE0zQXBQRjdRay10UFktTEN1NGtHYkpYVmFIMjRrMWFVM2M5T1FVSG56RlpwR0ZOWDJLNnNhWEh6bGFHX01oY011azBOeERKaw?oc=5) (Sat, 12 Dec 2026 02:51:31 GMT)
-- [Trybit Removes the Minimum for Auto Stablecoin Conversion and Expands White Label Checkout Options for Online Businesses - www.entrepreneur.com](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOGJrNTJyWFdNWE9aYWdEQUJKa1ZlNjVEal9KQUxENlZBWGVZclFzRHFqNElsT3FSM05feFZWUndXVWtUTTFDd3JvRE1iQTkzNnZvajhZSnlpdEpxMjJrNkw1dWQ3Q2dHbHpHSVdmMF9oTnAxZjhaWUR0R2Q3elIzc0FwQ1g5N0FaVU9PQVhhbG8wYmJUNlhRSkhJVDEwS1ZGZk10UUNOS2pkNWhFT2VOODZIczY3U09DdlAxNmlPMm1PR0NXaTEzSFVoWUh1eWdpNk1leFBHZkNsYUxhLWt1a1RQM19yaTJaRlpuVkJmNDVMd3dVWHc?oc=5) (Fri, 11 Dec 2026 19:28:41 GMT)
-- [FDIC finalizes stablecoin rules with lighter touch than OCC - Ledger Insights](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUWdROEFuN2k2SkFyd1Z1MHpwU3pzMm1yckh0clpoQnAzNWVrclh3ZzE4d20xWDhmYllHbUFwS0JRZ2ZQbkcwR1lHcnF4dm5mSEFKNWgtbW9tY2NTSVZ0UlpiOXBMX0JDWk5OMnRLM1JzRWNIMm5ud3FjZ3lNVDZqRzhLU1BvSWRYbWxhREw0N01SenR5THc?oc=5) (Fri, 11 Dec 2026 18:19:36 GMT)
+- [Circle Executive Wants Stablecoin Tech To Get &#x27;Really Boring&#x27; In 2027 As GENIUS Act Nears - Yahoo Finance](https://news.google.com/rss/articles/CBMipgFBVV95cUxQNjVXakVlVWV6Z3BXR2JLblNGVGs5RVRwekZvdTRfc2M5UGtDTWhQM051RkMydTFad3B5dmVUZk1ZMEM5UmJMQzJIS0dORjlaMWtCU0R0YmJWOE9QWDJKbzhtZWVoZVM2eVNrbTNqRExETWZVSkJLQ3hHVjVDUnVYRTc0RW1BcE1Vaks5NlRDWXZieFpKQWFRbTZVaTJhU2lQRXFPLS1n?oc=5) (Sun, 13 Dec 2026 09:52:15 GMT)
+- [Circle Executive Wants Stablecoin Tech To Get &#x27;Really Boring&#x27; In 2027 As GENIUS Act Nears - TradingView](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWGlkaWxPMWpXaVZCX3lZaTB4V2JvUzRFZ2dmSks1eFZPQWt0M1hfR0dmWm1pWi1QdkhuSmlsVDY4WDlvMjNuX2ZfQWt2M1doajB6c0w5eEZKakQ4aVljdlBkeDl2RUpXNFBzSDBiTi00em9IR29aVHZCTjA1a3didkNYX3lUNi1DRkN0U01RY19TNWhEVVN4czllSF9zb0x4RXlXelk1clZ4cUxRMWxLd3BuajdoRTJ1UEN5Wmk2d2hfOXFSLTIyRDl2TlB5M0xhTlZPbzlpUWw3WXBNZEZIYkJR?oc=5) (Sun, 13 Dec 2026 09:52:15 GMT)
+- [CoinShares: stablecoins moved $33 trillion in 2025 and issuers kept the reserve interest - Yahoo Finance](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYVZOSVk4VFBJLXU3UmVHVERuNHllcmJZM1o5bzBzSmx5MXJ2YjFlZFJnZko0czVuV2VNNUNueGpwbm9KV1U5UmtoVzMyU0haanExVFlpWUZVZTRNemN2cUNyd3dOTXNiRXUwSW1PQjJHbWZrenJ3Mi0xTm9oRktFbk91MG92czQ4Qk1jRjRPWXV2bVlyVFhPdHNJQ2o3WWVXRExxdW5BeU4?oc=5) (Sun, 13 Dec 2026 09:18:15 GMT)
+- [Ethereum’s Stablecoin Share Falls Below Half as Tron Adds $16.2 Billion - PrimeXBT](https://news.google.com/rss/articles/CBMinAFBVV95cUxNdU42ZWdGX2ZER1F5YVZoRDVQTDZ3T3RjUV9hOEdJS2NyWFRDWFppbDl3VzFRVEJKODFfOGl3TXdLa0dCa2ZfWlQwZFhJZi1GZl9HbUJOaG0yM0dJVWt0dWlzVHBJbC1FMkJYQnI3eFcwYjlFd3NjRnlHWlhLanJmbTM1UnJoM1Q2X2pSM3RYTlJ3STZKckZ6cHktNEM?oc=5) (Sun, 13 Dec 2026 07:01:45 GMT)
+- [Can Tron and Solana Benefit From Ethereum’s Shrinking Stablecoin Market Share? - 24/7 Wall St.](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcnhvaTVOQkJTa1o5OGQ5RU1qdjJRNzA0Q2xmVVl5SjFaTU9RSHdXSTFzYXVXalY0dFFlRDVvbHZtM0ZseXZyWjRyajdRNkE3OS1PQzNUdlotQmx2aG1GSWpxWDBOaDFNeFhPci12ZEFiOVNxQTlkWE05TDVPX1FZX1RKSldTcEpuM3VNdmdSWVRlMlVKbjFFcjRrV2lZNGx5OWJvUmVkVm1FbWZkYUZrcldnWkt6UU9INTIwLVA1ZG1VdEd6N1JaUDl2R3lUOVdr?oc=5) (Sat, 12 Dec 2026 20:41:00 GMT)
 
 <!-- END_dashboard -->
 
