@@ -10,11 +10,11 @@
 <!-- START_dashboard -->
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-14 11:44:33 (UTC)*
+*Last Updated: 2026-12-15 17:45:58 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$269,293,201,421** | 🔴 -0.02% | 🟢 +0.14% |
+| **$269,187,386,956** | 🔴 -0.04% | 🟢 +0.20% |
 
 ### 📈 Charts
 | Market Cap History | Market Dominance |
@@ -22,11 +22,11 @@
 | ![History](data/stablecoin_marketcap_plot.png) | ![Dominance](data/stablecoin_dominance_plot.png) |
 
 ### 📰 Latest News
-- [Kbank and Japan’s SBI Holdings to Study Stablecoin Remittances: 7 outlets compared - NewsCord](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZkFrTGk1WDJxRE1NT2Jac0ozNW1rN0JGWHFxWFdSOWk0VVlESUtJOVhoOWxtUXQ1Z3JqV2VlV2JjdmI5dGVWMWhjOVpGR2l5Y2xQRmk0UUVSR2hmNTlibU54NXkxUzFESlRNcGxXNGNsWERKTG1tRkZFN1NXeVN3dFhiQUxReXROQkpXaElVclFsXzNmVDNNWldsenN3c1ZaNjJsV0RBaHlYR0R3THRPRWtUWjNoeXhEUUwxeFRoN1Q1Q0FNNXhYRnBBUHl0czVn?oc=5) (Mon, 14 Dec 2026 11:20:12 GMT)
-- [FDIC final rule opens stablecoin door for US banks - FinTech Global](https://news.google.com/rss/articles/CBMijgFBVV95cUxPemNqbGN0OHliNF9zUndvdXVRdzZBYlFEcC1BYUM4YXJ4bnBoRFdFSldYNWx5OWdVZGpWODhWTWZ5Qmh1dkx5SjJ3dExKSmlMTHRxZUV2VG9fdWJJcmVxWklReHJMYnJZYnlyTVVNM3VFZHBiaVo4Nk9YUEgtbEZCM19ibno5Y0tDd21teHdR?oc=5) (Mon, 14 Dec 2026 10:04:44 GMT)
-- [The CLARITY Act’s stablecoin rewards fight after the FDIC’s final rule - Crypto News](https://news.google.com/rss/articles/CBMikwFBVV95cUxNa1lkRXhUNEthMzJQbS1tNng3XzZWVFBOYlJHT3g0V1JscW5BbmFRcUVIcXRheE1qcjMyZ3plbGRrZ3gyNVBucGFRcGp0TXA3VEl1UnlZMzZ5eTlSSkRkYzFsbWUtWHQ3ci1yY0dWNVpyRWJNRlNpRkxCY1ZGRndOOUUyZVp3WFJXSEEwMnpSdHJlYjA?oc=5) (Mon, 14 Dec 2026 10:01:36 GMT)
-- [Are Stablecoins Ready for Everyday Payments? Crypto&#x27;s 2027 Test - Yahoo Finance](https://news.google.com/rss/articles/CBMirAFBVV95cUxNY09vSnQtYm1KUWFwLS1lWHgzOUgxZHN2WE5qazg5d3FzbTVXeTV2MzN5V1lYT3ZjNGEybEkyRmQzZGRQZHJYdWtWRVlNNkFZM3lGWkNodjlMMmlDbzdlenczWWcxTTdCUDVkYVloTU9xRFFoZzVsdmJhTWJhNEc5U19Nc29Za1V5MkEyQzVOTDZhQjZVUjNOZHNrTnRvOHZJMGtxekZpU0g1QlRP?oc=5) (Mon, 14 Dec 2026 09:41:50 GMT)
-- [FDIC Finalizes GENIUS Act Rule for Bank Stablecoin Issuers - Blockhead](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbzJpckpGVUxpc19KUmJkbkFHVnh5RjZxekk0ODN5TFdNWW1IVHRaYlFpMmRPNmY5R2F4UTNmTEsxaUtmTHp0aUVEXy04UHV5M21ZOTR5N0I2a18yVDFENEJnMWdBSndrVW45REh2THpKQU15bWdYZWh1bV9QOXB6SVlxMFBsREF4dDFUZmJhdVI1TDlMdG5takF2UQ?oc=5) (Mon, 14 Dec 2026 09:33:53 GMT)
+- [OCC opens GENIUS applications for stablecoin issuers and waivers - Ledger Insights](https://news.google.com/rss/articles/CBMinAFBVV95cUxONVlITXUtWkc4R3JGN1lpQVRKU21wWGxvcmdpRm9OZUdCb2hWUF9YSlIxZ05vS2dPN0c1RWJ3MkRuUjFkY3pKNU40Ymc2QUNnOUszeTNlWWdLTHctNTRXQlpIVmlGUzN6ZjFYR0h0Nm5qeEdMUkl3WnJhSUIwS0xqTHpBc0syTUNnOWFMT0VGemREWC03b3VmcmxoMVc?oc=5) (Tue, 15 Dec 2026 16:35:46 GMT)
+- [Bank of England keeps £40 billion cap in final UK stablecoin framework - The Block](https://news.google.com/rss/articles/CBMivgFBVV95cUxNcEl2QTFkRTgxUEJNRHdmWlNHcDBrQTE2UkFfRzFQZ2ZMQXo1R0YtUmdpUTJyZThYMzVMQ1BnYWVyMC1KRXlKUW5jY1RPdzBzSVRxMTZfYl9iOVlIeVFPODFScHR6UjNRblN2cDlRSkowWDBiRWJ6OHE4Zy1KZ08wNHdfMUJjMUFxR0xlOUNxQm5vY0hzVGNCZUJwS2pzODFBSXh2NGVkTEZpNmIwWEZYZm1DakNnMURabGl2NHpR?oc=5) (Tue, 15 Dec 2026 15:10:00 GMT)
+- [Circle Sets March 2027 Deadline To Make Stablecoin Quantum Safe - Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRkM2MGdTWUlCdUdWZFE2d0w0WUhEbHVoREN4MndqU3pQZDFtYWt0T1JDRmx2c2hRRlNrWE1XQjkyRmNLeXlqZTF5Q1VnX3BNbDBacmhmc0REa0tfNlNPRENLenlLSmRnNGlHRTA1VTFSU05rQ2szSnhGRDJ0Rm9kUzVLNEItVVdBSWUtNS1LaGlNMmJELVE0QUFVYjE?oc=5) (Tue, 15 Dec 2026 14:10:00 GMT)
+- [US Stablecoin Market Opens to New Players Under the GENIUS Act - TradingView](https://news.google.com/rss/articles/CBMivAFBVV95cUxPUWhUTlF0NVV3ZnBzNGZ2ZlBCSVFUVFd2T1RfZDNvRkRoUHpmWFpuRDZ3MzZrbGhfTEhJRXN4cTFTZXZoY1dTbkRGR1ctM0xabExzTGE0TzJOeDBHczJYLVMxSDlUOVlScU13aWVNLVhJLXZhcVFmNEtlYkRMb1pJYllsS2pCc29hcjNrMmdiakE3bVZ6enNVdmNuVlRqbjdvLVZMOFJXWnVlalMycEc3LUU0Y2IzOHV4TDF1cA?oc=5) (Tue, 15 Dec 2026 12:55:14 GMT)
+- [FDIC approves final GENIUS Act rule for stablecoins - The Paypers](https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ2VxQ1BuV2N6SFZmWUo0dDZjalh2dTdOSEdSMHJ4RmRTbWV0Z2oyb3E1bjBXTGFJNWlXYmVDaDNiMWJiLV9ZSDJvVW5BakRNejNJalNvcXdZOGE5LWpMRzNzT2VtdVQ1X2d4bFo4VVJVR2lVb1lyRkdVdWNrWFNVbnJTSDd6OWtLbExlZHpSRi1OblhEUzkwYmt5UlFTTTRMUFhF?oc=5) (Tue, 15 Dec 2026 12:18:46 GMT)
 
 <!-- END_dashboard -->
 
