@@ -10,11 +10,11 @@
 <!-- START_dashboard -->
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-17 04:00:07 (UTC)*
+*Last Updated: 2026-12-18 03:22:36 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$268,801,864,340** | 🔴 -0.04% | 🔴 -0.19% |
+| **$268,964,036,280** | 🟢 +0.06% | 🔴 -0.04% |
 
 ### 📈 Charts
 | Market Cap History | Market Dominance |
@@ -22,11 +22,11 @@
 | ![History](data/stablecoin_marketcap_plot.png) | ![Dominance](data/stablecoin_dominance_plot.png) |
 
 ### 📰 Latest News
-- [OCC opens stablecoin licensing under GENIUS Act with Jan. 18 deadline - Yahoo Finance](https://news.google.com/rss/articles/CBMiowFBVV95cUxNRExfdG03NHFpWllMeWZhR1E5MGNmLXBBRHJEODhleVVuZzd6dVlzT0VFYjhFa0NOLUdmZTBSM1loemlydVFmb285cTFxeEwyRDNsbkhha2pxRUdYeUxoYkRuYkc2QkhQYnR1QXhSMVIzOGh2SUE5dHdfTDJRWEwtZE5CcmhGN3p3bWhwUVNkT1Z0YnpWNE9qdnNDZFF4QXR3MUow?oc=5) (Wed, 16 Dec 2026 22:05:25 GMT)
-- [Unresolved Concerns — Built on Fault Lines: Four Sources of Instability in Stablecoins - Bank Policy Institute](https://news.google.com/rss/articles/CBMiogFBVV95cUxQeV9ydnF5emh1YjhpeE5Bd3FnTnBacGdzLXFwYVVGSFF4X0F0TGVPZXNMTzVfaVFwOUlJcWsxNlFZQmpQX0hnUUtCVmVWMXNUMkZhc200ZUN3OXRlWGNkNlFQcFdMZzN5bFFYeUpZQ0d5WHpuc3RFaDNRREVSYnBNOThDYUFwVGtybFNscEdGSHFpTWYwMnhEV2dVem9lRVJjV2c?oc=5) (Wed, 16 Dec 2026 20:55:21 GMT)
-- [Stablecoins: Where are the business opportunities for banks? - News - Media &amp; Politics - Schweizerische Bankiervereinigung - Swiss Banking](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ3JwWDJ6dm4xSERLRFZXcmU0THZGcmRETGRIeXhJaUx4TlJqQ0FkNjZBNndIbWl4N0FTTXFNd0xxMVlQVk9ORmdvaDIyZ0tqZEVTeTc3NGJYUkhTYXh3TzRjRG1sOUdtNmFpZUdtLTV3LUVvNk44YUtQTkhER2xKY3FFTURwU1JJdlBBcHVjZi12bThCUDZVcTg1U2lweHBUejB3OVVzYV9oMHFNY0JZaE5oVnVDWnRwUmdHaVNHMlFLdjQ?oc=5) (Wed, 16 Dec 2026 20:43:18 GMT)
-- [Ajna Protocol Co-Founder Quintilian Sees Stablecoin Boom as Wall St Embraces DeFi – FINTECH.TV - Yahoo Finance](https://news.google.com/rss/articles/CBMiogFBVV95cUxNaXNQZjNpbXQ4V1U4NjZYMVpBYXlFNFFKMHRBbWs2UFhLWC1ZaFJYWE5CdFZzcFpwbG5vU3EzSW05QndwVDJ1VTM0S0dfU2Q2WEhyVS1fXy04ZnNKT2pUeTZYbkdmeXhVa1g2dmdYZ2ZMemlOV0FzTmdLaXhERHRnTm5oNEJ4cTNjei1JTEpMNUQtUmUzYmdSbjA4cnZRMXhwTFE?oc=5) (Wed, 16 Dec 2026 17:55:34 GMT)
-- [Stablecoin Issuance Officially Greenlit in the United States - Seyfarth Shaw LLP](https://news.google.com/rss/articles/CBMipwFBVV95cUxPX2RORmdGY2hxYTFzM2lLdXI0VVl6T3ZaU3U2ZnZJR3JPZkJiUlNGc2ZNZXZZSmV2SW5EZF9wVEhsV1hMdkdsT3FXMU1tckZqaXBVU3kzWmpfdGZ3akI4MVItWHlydUlmQ3JpTVVBWFREdkROTlY3RlRsR0pGM0VUSWZJYkxoTE9LMUJXWE8xcUh0anMyRmJDR185Y3pZZmVockRyWFZIVQ?oc=5) (Wed, 16 Dec 2026 17:38:30 GMT)
+- [USD1 Stablecoin Supply Drops to $2 Billion - Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkV3blJNS3o1QUZSb2VwZmhjNkxzLWxPQ1ppSVE5RHhtVHd6OWFSSnVhSE9qS05ZbndfYXpRQVZrTGtabGRidnl1a2JLSVVyWGxOSjlQVFJJTUtJZzBzUFhLY3lOMGJMb1FtaVZqT2NtMEVicHAzOGs4VU9BaDNqTktBSzVwRVh2aGxEamFCdmRNdw?oc=5) (Fri, 18 Dec 2026 01:42:00 GMT)
+- [CZ Sold $2 Billion of Trump’s Stablecoin Before Holders Pulled $3 Billion - BeInCrypto](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CZWo0aFB1MFRHaFZ6YjdEQ2FDVDMzSXpWdVI1YVZMQ0M1cHRzczAzSXQtU3dKY0RWOGE0OUdOYlBjMElrUElNcm5iU2p1ZWRub2lvb1gzOG1YMksyQXQ0VEFqbWpnYWZIYW01Smt1aw?oc=5) (Fri, 18 Dec 2026 01:00:00 GMT)
+- [U.S. Bank Connects Stablecoins With Traditional Investment Products - PYMNTS.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdXJUSUFJSURYdkJFS0dOUEN6M3R6QTFHeUhmT09tb0dESkdrTkpoR3o2QUNnYlRTV2JJUjlTOHNWTkUtVkRIcy0xdXdMMnlxel9xaEdYTlpUUFQwcUhZSUxMRUZzejk4cWQtU0lnVzF5Q09WaWVKN0FkQVh2TXdvLThCZGczbWZ4MFR6a01wMU1mUmpJc0NsUjhlQWV4ZHdYdjVjVU50VWJvSXNIRTBr?oc=5) (Thu, 17 Dec 2026 23:15:00 GMT)
+- [Paystand Looks to Bridge the Gap Between Stablecoins and Agentic Finance - Finovate](https://news.google.com/rss/articles/CBMimgFBVV95cUxOLVBkLWtGUmpMVFpROWcyWmhaSXhFcEVjQ1ZqWXBvWHhNa1JjX3BuZGM1QzlxcktZZkZhYWc4M0NfWWQ3c253RWFFcnN6djRlSVBNY0RTaHNvNUZLSmNraHo5QVl6ek1sRXd4NFBNOE5OU2x1eGlwem5ja3h6cUl6amxVZVFyQTBYUXVENUVETUdybmtxV0hXZDlR?oc=5) (Thu, 17 Dec 2026 21:33:43 GMT)
+- [UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027 - CoinDesk](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdHhEOFRaSllmUDhxWDhwVzZ4Tll3RWd3b3pWR0NFdUxKdXJoX05iZUFKWGtiTTVhamRwWENUUVdjU0JsdVUzMWplMDVpZC1NWVdJWi1FallpeVl1MS0zUHF6NkQ4d3M1QTVKXzJ3ZTFnbms0ZV94NS1uLWNJcW9qdEh5NDlwTGV0cGZuelMybnhRQjZLRnEyMHJHVGxSbnhjMlQ1aTk2V0tsaThDWndHOGNGczFVQmh6TDd1MjFqQThRUQ?oc=5) (Thu, 17 Dec 2026 20:44:33 GMT)
 
 <!-- END_dashboard -->
 
