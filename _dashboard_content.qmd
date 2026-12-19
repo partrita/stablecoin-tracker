@@ -1,14 +1,14 @@
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-18 03:22:36 (UTC)*
+*Last Updated: 2026-12-19 03:16:46 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$268,964,036,280** | 🟢 +0.06% | 🔴 -0.04% |
+| **$267,663,697,474** | 🔴 -0.48% | 🔴 -0.63% |
 
 ### 📰 Latest News
-- [USD1 Stablecoin Supply Drops to $2 Billion - Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkV3blJNS3o1QUZSb2VwZmhjNkxzLWxPQ1ppSVE5RHhtVHd6OWFSSnVhSE9qS05ZbndfYXpRQVZrTGtabGRidnl1a2JLSVVyWGxOSjlQVFJJTUtJZzBzUFhLY3lOMGJMb1FtaVZqT2NtMEVicHAzOGs4VU9BaDNqTktBSzVwRVh2aGxEamFCdmRNdw?oc=5) (Fri, 18 Dec 2026 01:42:00 GMT)
-- [CZ Sold $2 Billion of Trump’s Stablecoin Before Holders Pulled $3 Billion - BeInCrypto](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CZWo0aFB1MFRHaFZ6YjdEQ2FDVDMzSXpWdVI1YVZMQ0M1cHRzczAzSXQtU3dKY0RWOGE0OUdOYlBjMElrUElNcm5iU2p1ZWRub2lvb1gzOG1YMksyQXQ0VEFqbWpnYWZIYW01Smt1aw?oc=5) (Fri, 18 Dec 2026 01:00:00 GMT)
-- [U.S. Bank Connects Stablecoins With Traditional Investment Products - PYMNTS.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdXJUSUFJSURYdkJFS0dOUEN6M3R6QTFHeUhmT09tb0dESkdrTkpoR3o2QUNnYlRTV2JJUjlTOHNWTkUtVkRIcy0xdXdMMnlxel9xaEdYTlpUUFQwcUhZSUxMRUZzejk4cWQtU0lnVzF5Q09WaWVKN0FkQVh2TXdvLThCZGczbWZ4MFR6a01wMU1mUmpJc0NsUjhlQWV4ZHdYdjVjVU50VWJvSXNIRTBr?oc=5) (Thu, 17 Dec 2026 23:15:00 GMT)
-- [Paystand Looks to Bridge the Gap Between Stablecoins and Agentic Finance - Finovate](https://news.google.com/rss/articles/CBMimgFBVV95cUxOLVBkLWtGUmpMVFpROWcyWmhaSXhFcEVjQ1ZqWXBvWHhNa1JjX3BuZGM1QzlxcktZZkZhYWc4M0NfWWQ3c253RWFFcnN6djRlSVBNY0RTaHNvNUZLSmNraHo5QVl6ek1sRXd4NFBNOE5OU2x1eGlwem5ja3h6cUl6amxVZVFyQTBYUXVENUVETUdybmtxV0hXZDlR?oc=5) (Thu, 17 Dec 2026 21:33:43 GMT)
-- [UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027 - CoinDesk](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdHhEOFRaSllmUDhxWDhwVzZ4Tll3RWd3b3pWR0NFdUxKdXJoX05iZUFKWGtiTTVhamRwWENUUVdjU0JsdVUzMWplMDVpZC1NWVdJWi1FallpeVl1MS0zUHF6NkQ4d3M1QTVKXzJ3ZTFnbms0ZV94NS1uLWNJcW9qdEh5NDlwTGV0cGZuelMybnhRQjZLRnEyMHJHVGxSbnhjMlQ1aTk2V0tsaThDWndHOGNGczFVQmh6TDd1MjFqQThRUQ?oc=5) (Thu, 17 Dec 2026 20:44:33 GMT)
+- [GENIUS Act Updates for Banks — Including Banks Not Issuing Payment Stablecoins - Skadden, Arps, Slate, Meagher &amp; Flom](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzVKNmZUemhzbzlnMFhoMm5RRW1zYUxQalAteklDUmNTQi1VdjV6YUpMQkVMWHBDc2F3SWZKOGRIZ0VDQnhESmoyckNQUlV6bUQ1bEhFTGpSSkF5ZXpsNmh4Sy1Mb1l1bE5faXFlVU9JeFc5MWw4OXVqOUdzbnQ3a3o4bjY2T2toREE?oc=5) (Fri, 18 Dec 2026 22:48:04 GMT)
+- [Stablecoin Expansion Creates New Business for Financial Crime Specialists - PYMNTS.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxPN2pFQW0tQkNHYUlUYThkOE1XeTJ0X3pLdHB2SXdmMEpnVzUxaU4ycWFYX2JvQl9DOG5hZ0ZqbEU5c3I3VGRCcGROSFU1RDVzel9wTnVrblBMLTRQRkQ3dEZpQV9sX2FLcWw0OVFJeXFaY1cwYVJQNFk3Yk9ZN2U4RnZCNk1hQmRQRVFfb004cVN3QzNtV2sySV9BN2tBYURUdXhHR2xoaTJfd29lUjRweTU3cw?oc=5) (Fri, 18 Dec 2026 22:47:01 GMT)
+- [UBS enters stablecoin reserve race ahead of January rules - Dealroom](https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3FGdXlCc2dzNVhtYmZ4bTJ0X1Jod05Za09jV1dRQjdSY3B1Q3lhNFhjQjZJQzR1YUNGVTB2UTNpOEo4bC0xc0p0UWQ2UGdQSldrUzRCdDRDRkZHRWVuNDFQOFpJQTNoTk1QMzJBLUdsbWJzTUpaekl2eFJpdWVOWnFPRmI2TVFzVnBLVzVqcFE1X1lxZnc?oc=5) (Fri, 18 Dec 2026 18:27:30 GMT)
+- [&#x27;Serial liar&#x27;: Witkoff and Justin Sun continue to clash over World Liberty&#x27;s USD1 stablecoin - The Block](https://news.google.com/rss/articles/CBMiswFBVV95cUxQeTU3eFJrZUZ5ekNIUWprb3V5Wm92bUJ2SDFTQjlGMlJkaUVCT0tKVE81RjB2WTUwMGFrWWYtcEp5WW1NTlNUUDNKckFVVlRzUE9RNVMtdnExZVp2UHdOZDJlSG10OXh3cFlMM0p6YjdVNi0ydHd1SVA0MFRqSjdnRE5qNUNVWEFDUkQwdmhsVnNCZ1lCdERJSVZGbjJzY1I4U3NDMFFHZ3lXUjV6TEIwVmJVdw?oc=5) (Fri, 18 Dec 2026 18:06:00 GMT)
+- [Banks Are Joining the Stablecoin Race. What Changes for Users in 2027? - BeInCrypto](https://news.google.com/rss/articles/CBMidkFVX3lxTFBuaXJvdV9tTFRZeWtTbkEzenNRMXl1eXVLSzZCOHNBRHNrX3dTLWJYTnF1TUk4dVNuV0Fhbl9KNUhBeXRERTg0eHVxbENHNFpCVEphVHk4YmFYOWZmaWJNbk0xejZGTERtMW1vUXBnTDJOc2dkeWc?oc=5) (Fri, 18 Dec 2026 16:47:58 GMT)
