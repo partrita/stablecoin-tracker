@@ -1,14 +1,14 @@
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-19 03:16:46 (UTC)*
+*Last Updated: 2026-12-20 02:58:12 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$267,663,697,474** | 🔴 -0.48% | 🔴 -0.63% |
+| **$267,786,742,909** | 🟢 +0.05% | 🔴 -0.58% |
 
 ### 📰 Latest News
+- [Infinite taps Socure to automate compliance decisions for B2B stablecoin payments - Biometric Update](https://news.google.com/rss/articles/CBMivAFBVV95cUxNMXpuWDBJLUJMUHFKakx2emxpVEdUZElCYU5IYXgxWTBmaTBLLTQxTGZtbDVidzNPSFVlUlJ1WHVtcldmQlg4eXNaOTRONGFTZ1ZuVm5pQ3FVNllObkJhbGFXSE1RTHRuUjcyQjl1aUZ4OWlldUpHSzNGd0cyVHphUHNSSkQ5Z21aNjJ0cUV6RzZ0cUlBMk41RVByRUlmRE5fcmxFSGpIMGpXdTE0aXgwZUFvbGFlRDdITllQZw?oc=5) (Sat, 19 Dec 2026 20:52:00 GMT)
+- [BPInsights: December 19, 2026 - Bank Policy Institute](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HNnR5RzRzWU00R2w0OHVvZU5pVHd2SGdtdTRGSXhycTJnWmYxMldPenZ0bV9sWFBYemh3WkM3eFdMYUJhckF4TFhxWVM1b3ZNS3lPR19ldw?oc=5) (Sat, 19 Dec 2026 12:00:00 GMT)
+- [SBI Holdings and South Korea’s Kbank Partner on Stablecoin Cross-Border Payment Trial - Medium](https://news.google.com/rss/articles/CBMiygFBVV95cUxQMUJ2SHdSbEhFMTh1U0FmR0xsYTlDdjkyWHJpM2NPTVJkSHZ1bDZ2NTVtSFVlYzFpdktmMGRYcHYxY0loTjdTZ2NQdjFjSXRteHBPMHJ2b09ValQ4UGlmeDdKbHE3UVpaMkZpZ042b3VJUjlzZ1VYTG8tV3g2TE9SU1l2Y1JQTlF4ZldnMVNEeGlPbnBUNEQyaG4wdHpKT0FwcGQ4ZU50TDZmQ3dUMGpzdl9VTWZueW9nS0EyNkQwYmtmU3o0RmdqSmFB?oc=5) (Sat, 19 Dec 2026 01:18:17 GMT)
 - [GENIUS Act Updates for Banks — Including Banks Not Issuing Payment Stablecoins - Skadden, Arps, Slate, Meagher &amp; Flom](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzVKNmZUemhzbzlnMFhoMm5RRW1zYUxQalAteklDUmNTQi1VdjV6YUpMQkVMWHBDc2F3SWZKOGRIZ0VDQnhESmoyckNQUlV6bUQ1bEhFTGpSSkF5ZXpsNmh4Sy1Mb1l1bE5faXFlVU9JeFc5MWw4OXVqOUdzbnQ3a3o4bjY2T2toREE?oc=5) (Fri, 18 Dec 2026 22:48:04 GMT)
 - [Stablecoin Expansion Creates New Business for Financial Crime Specialists - PYMNTS.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxPN2pFQW0tQkNHYUlUYThkOE1XeTJ0X3pLdHB2SXdmMEpnVzUxaU4ycWFYX2JvQl9DOG5hZ0ZqbEU5c3I3VGRCcGROSFU1RDVzel9wTnVrblBMLTRQRkQ3dEZpQV9sX2FLcWw0OVFJeXFaY1cwYVJQNFk3Yk9ZN2U4RnZCNk1hQmRQRVFfb004cVN3QzNtV2sySV9BN2tBYURUdXhHR2xoaTJfd29lUjRweTU3cw?oc=5) (Fri, 18 Dec 2026 22:47:01 GMT)
-- [UBS enters stablecoin reserve race ahead of January rules - Dealroom](https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3FGdXlCc2dzNVhtYmZ4bTJ0X1Jod05Za09jV1dRQjdSY3B1Q3lhNFhjQjZJQzR1YUNGVTB2UTNpOEo4bC0xc0p0UWQ2UGdQSldrUzRCdDRDRkZHRWVuNDFQOFpJQTNoTk1QMzJBLUdsbWJzTUpaekl2eFJpdWVOWnFPRmI2TVFzVnBLVzVqcFE1X1lxZnc?oc=5) (Fri, 18 Dec 2026 18:27:30 GMT)
-- [&#x27;Serial liar&#x27;: Witkoff and Justin Sun continue to clash over World Liberty&#x27;s USD1 stablecoin - The Block](https://news.google.com/rss/articles/CBMiswFBVV95cUxQeTU3eFJrZUZ5ekNIUWprb3V5Wm92bUJ2SDFTQjlGMlJkaUVCT0tKVE81RjB2WTUwMGFrWWYtcEp5WW1NTlNUUDNKckFVVlRzUE9RNVMtdnExZVp2UHdOZDJlSG10OXh3cFlMM0p6YjdVNi0ydHd1SVA0MFRqSjdnRE5qNUNVWEFDUkQwdmhsVnNCZ1lCdERJSVZGbjJzY1I4U3NDMFFHZ3lXUjV6TEIwVmJVdw?oc=5) (Fri, 18 Dec 2026 18:06:00 GMT)
-- [Banks Are Joining the Stablecoin Race. What Changes for Users in 2027? - BeInCrypto](https://news.google.com/rss/articles/CBMidkFVX3lxTFBuaXJvdV9tTFRZeWtTbkEzenNRMXl1eXVLSzZCOHNBRHNrX3dTLWJYTnF1TUk4dVNuV0Fhbl9KNUhBeXRERTg0eHVxbENHNFpCVEphVHk4YmFYOWZmaWJNbk0xejZGTERtMW1vUXBnTDJOc2dkeWc?oc=5) (Fri, 18 Dec 2026 16:47:58 GMT)
