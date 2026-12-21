@@ -1,14 +1,14 @@
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-20 02:58:12 (UTC)*
+*Last Updated: 2026-12-21 03:19:28 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$267,786,742,909** | 🟢 +0.05% | 🔴 -0.58% |
+| **$267,914,381,682** | 🟢 +0.05% | 🔴 -0.51% |
 
 ### 📰 Latest News
+- [Why Payment Companies Are Paying Billions for Stablecoin Orchestrators: By Jason Fullam - Finextra Research](https://news.google.com/rss/articles/CBMiswFBVV95cUxPQWFnMG43NFh0Z1VaWVo3YXBmdkpLR05MblJJcEpDcEZtdkNRUXJJRUgtWFRDaXFDVl9jWjBWVHJmRnktZ3pBMHJfd2NMLUFOU2lXNGhkbnh0T1p6X2VDUURwNG52V1ZUcWZpV1gxdjd3OF9NM25sTEJ2ZzBUZkRkWTZNaDVhRjF2VzdmMVgwMy1LMk95aXYyOUZwSEtaSE9MeXM3MWU1SFJIRUlWRkl4anF6Zw?oc=5) (Mon, 21 Dec 2026 02:25:54 GMT)
+- [Dubai’s New Stablecoin Rules Could Give RLUSD an Edge Over USDT. What Does It Mean for XRP? - Yahoo Finance](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUWVNNVhKTGJEbnBjRHZQY1U1Rkt1ekFzNkVrcHo5OExaOUxCSFRwa0hRb2VtbWo4cGpoUHREWXVKb3JCRkY5dERVOE53SE1WTlA5Q25naDNlV24wZ1doNXZ3UmZMZEVQcUNvTkxHNDQtUk5xZVFYa0dmblZhcVFBN3pxWjIxN2UteWNhUmc3Y2JlaXJjSm5CZDI2dlg5QUZ1?oc=5) (Sun, 20 Dec 2026 21:05:10 GMT)
+- [Dubai&#x27;s New Stablecoin Rules Could Give RLUSD an Edge Over USDT. What Does It Mean for XRP? - 24/7 Wall St.](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOblBTYzdqckZ2V1ZvNGIwUTQ2VHJJUDNIZ1o0WklFRU1OSnl5NUVYdDYxQVY5R1gtSXA2Y3Y3aV85ZzhBZFA2SVVzVUpIUElqdUFRYm02STdlcTg4bkNLb2kxM2VfM0JtMUs1V0hnNkhSSTlZSU1idmF1WU5NUWI3M1F1TnJVdHU4Q2ZodUZlb1NpdlE3V08xTk13d3Q1N1M1aE4yRTJZRVg5QlNUSFNLUENUQW94VWtJaGNLTHlEQk1QWndnd3E1M0QtakVPRFVBNzBxRWF5cWZmRVVMTGlEeQ?oc=5) (Sun, 20 Dec 2026 21:05:00 GMT)
+- [Trump-Backed USD1 Stablecoin Lost Its Peg, Drawing Lawmaker and OCC Scrutiny - International Business Times](https://news.google.com/rss/articles/CBMigwFBVV95cUxOY0VPUlZVWHRlREp1ak9KYjZYdnFFVURpU1lUM0FjeVZ0WFY1Q1hsWFplTXJudFlvWkJGbmxCSk9zd3JpcmhUblA1Ri1uLU9lZngtcmFrT04xbC02UDNLRGk4enVCdGc0YXlMR1FmYk03czluSGVCaW1hZ3BPenFPbTRPYw?oc=5) (Sun, 20 Dec 2026 16:23:01 GMT)
 - [Infinite taps Socure to automate compliance decisions for B2B stablecoin payments - Biometric Update](https://news.google.com/rss/articles/CBMivAFBVV95cUxNMXpuWDBJLUJMUHFKakx2emxpVEdUZElCYU5IYXgxWTBmaTBLLTQxTGZtbDVidzNPSFVlUlJ1WHVtcldmQlg4eXNaOTRONGFTZ1ZuVm5pQ3FVNllObkJhbGFXSE1RTHRuUjcyQjl1aUZ4OWlldUpHSzNGd0cyVHphUHNSSkQ5Z21aNjJ0cUV6RzZ0cUlBMk41RVByRUlmRE5fcmxFSGpIMGpXdTE0aXgwZUFvbGFlRDdITllQZw?oc=5) (Sat, 19 Dec 2026 20:52:00 GMT)
-- [BPInsights: December 19, 2026 - Bank Policy Institute](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HNnR5RzRzWU00R2w0OHVvZU5pVHd2SGdtdTRGSXhycTJnWmYxMldPenZ0bV9sWFBYemh3WkM3eFdMYUJhckF4TFhxWVM1b3ZNS3lPR19ldw?oc=5) (Sat, 19 Dec 2026 12:00:00 GMT)
-- [SBI Holdings and South Korea’s Kbank Partner on Stablecoin Cross-Border Payment Trial - Medium](https://news.google.com/rss/articles/CBMiygFBVV95cUxQMUJ2SHdSbEhFMTh1U0FmR0xsYTlDdjkyWHJpM2NPTVJkSHZ1bDZ2NTVtSFVlYzFpdktmMGRYcHYxY0loTjdTZ2NQdjFjSXRteHBPMHJ2b09ValQ4UGlmeDdKbHE3UVpaMkZpZ042b3VJUjlzZ1VYTG8tV3g2TE9SU1l2Y1JQTlF4ZldnMVNEeGlPbnBUNEQyaG4wdHpKT0FwcGQ4ZU50TDZmQ3dUMGpzdl9VTWZueW9nS0EyNkQwYmtmU3o0RmdqSmFB?oc=5) (Sat, 19 Dec 2026 01:18:17 GMT)
-- [GENIUS Act Updates for Banks — Including Banks Not Issuing Payment Stablecoins - Skadden, Arps, Slate, Meagher &amp; Flom](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzVKNmZUemhzbzlnMFhoMm5RRW1zYUxQalAteklDUmNTQi1VdjV6YUpMQkVMWHBDc2F3SWZKOGRIZ0VDQnhESmoyckNQUlV6bUQ1bEhFTGpSSkF5ZXpsNmh4Sy1Mb1l1bE5faXFlVU9JeFc5MWw4OXVqOUdzbnQ3a3o4bjY2T2toREE?oc=5) (Fri, 18 Dec 2026 22:48:04 GMT)
-- [Stablecoin Expansion Creates New Business for Financial Crime Specialists - PYMNTS.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxPN2pFQW0tQkNHYUlUYThkOE1XeTJ0X3pLdHB2SXdmMEpnVzUxaU4ycWFYX2JvQl9DOG5hZ0ZqbEU5c3I3VGRCcGROSFU1RDVzel9wTnVrblBMLTRQRkQ3dEZpQV9sX2FLcWw0OVFJeXFaY1cwYVJQNFk3Yk9ZN2U4RnZCNk1hQmRQRVFfb004cVN3QzNtV2sySV9BN2tBYURUdXhHR2xoaTJfd29lUjRweTU3cw?oc=5) (Fri, 18 Dec 2026 22:47:01 GMT)
