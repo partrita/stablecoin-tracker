@@ -10,11 +10,11 @@
 <!-- START_dashboard -->
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-22 04:58:04 (UTC)*
+*Last Updated: 2026-12-23 04:11:00 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$267,591,392,433** | 🔴 -0.12% | 🔴 -0.59% |
+| **$267,135,633,544** | 🔴 -0.17% | 🔴 -0.66% |
 
 ### 📈 Charts
 | Market Cap History | Market Dominance |
