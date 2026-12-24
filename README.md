@@ -10,11 +10,11 @@
 <!-- START_dashboard -->
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-23 04:11:00 (UTC)*
+*Last Updated: 2026-12-24 04:17:49 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$267,135,633,544** | 🔴 -0.17% | 🔴 -0.66% |
+| **$266,954,789,292** | 🔴 -0.07% | 🔴 -0.69% |
 
 ### 📈 Charts
 | Market Cap History | Market Dominance |
@@ -22,11 +22,11 @@
 | ![History](data/stablecoin_marketcap_plot.png) | ![Dominance](data/stablecoin_dominance_plot.png) |
 
 ### 📰 Latest News
-- [SoFi’s stablecoin takes on Circle’s USDC for institutional crypto settlement at EDX - CryptoSlate](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZmdZSmdPOExuT3RaUWxaaEZ1a2VmY2NpbDVseUpLbFBTV3ZWbmhMRDFBclZKUktzbjJnOG1CYVNTdnVYV2dnWUxqMXo3UkJpYlhzV2JicXVxY09mUmE1TFMwOU9RUm5HdmMxM0pPTEFFYmRVdFhPVEY4YXpnZ0ZxcUE3Q2paNl9mU1kwSW9ydnJSUEFfSUZPTXo2dWRnRDlMckp0aGJKUGx5QQ?oc=5) (Tue, 22 Dec 2026 04:40:00 GMT)
-- [Tacit Token: Tacit V2 opens its private stablecoin pool in public beta - 22 Dec 2026 - TradingView](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOXlFZGxDNk5QYkYyY3p5c1JyWGJiekFUSTRZSzZ5MUYwRjFmVjBWQWZGRDFXZDdSbzVJN1ktbnFLdFJqeUI4NmVyRWFWcDlhTUlkVmZkZXR3SDBUTW0zMWlmdUdXeXEybDNKcy1EMXkxbWJ2S1NaSVNYQ1dSRmZGRjUzUG5sVnI0b0RkSFhJa1NkbkgyN0NuYjE3a2p6YjZiSnZCWDlSdS03S00wdTdFckFQdkQwVjRacndZdmlzeDJsV2ZVdVJuYlFLUWJaUFdUTE9Vc2IxZHNJVk1sMWc?oc=5) (Tue, 22 Dec 2026 03:00:00 GMT)
-- [Coinbase and Kakao Pay Explore Korean Won-backed Stablecoin - Briefs Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxOXzFpVHJpNHd6RURsTXQ4X1pUTndLT1hJUERPaDM5MlRRZE1EdVFLcUc3anBqYVJKNlNaTm9qTElpNnh3eHBNZV9Odl9iNWtjM2pCSDBpSjhOYzF5eDQ3OWtYbmdjMTNNekFyZHhVZHM0QTd6UzQtaXpLTnpKbTdoYkU4TUpYbDFRdXZ6azAweVE?oc=5) (Tue, 22 Dec 2026 02:30:00 GMT)
-- [Stablecoins and tokenization to drive crypto in 2027: Grayscale - CNBC](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOHhfUHZOZGsydWpvVW9aZUxmTEFkNU9JNDh5RUp5d2tyNEV5bHZQdjBGVjk2a3czX2t3REowb1YyQ01FM0FQOXoyNGFWV3dMbFA3NGRrSWlnOXFkcDBtVnNyMXRtUkJXMmd0SlBVd2pOOVBNX3F4dTNSUWhobnIyUm5jWWZzUjZYOFY4eGJxMW5NbDFIR0dzUjA4a1F4dTN6aDBoOHF6T3U?oc=5) (Tue, 22 Dec 2026 01:34:19 GMT)
-- [GENIUS Act Updates for Banks — Including Banks Not Issuing Payment Stablecoins - JD Supra](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZl9BOVU5LUtWMW9rbWE1cGFfVnpGUER2a0p1VVJLeXdiVTR6em5kV0lJdHpFQjRqWlpZX0Z0QnBpYnp5YnRRUEJWNmt5cnpuX3lnVGJIcmRmS3NPb0lZUF81TWhXSVhqZEdzMkFuZXFVSllzdWVndWl2dHEzYzA3eEdEOTZyQkFR?oc=5) (Mon, 21 Dec 2026 22:48:06 GMT)
+- [Treasury Just Gave State-Licensed Stablecoin Issuers A Year Of Breathing Room, And A Hard Cap On Growth - Forbes](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeFowaHF1aTl2V0s0NXlYZm9wamZFZEZJZzltVjUyaGZ1NjFNMy16ZTVyMlNxTEZpbzl0UEhRdktheFBGb194cUNYYlBsb2RjZmk2Z1lPTEFySFczaGxGUFBvck1KcnZZUXczTUU0U3VTTTZFMzhQTmFBYzBFdjM5SXM3aHIydmpGWC1TTnd2VzVZWFZXYjdGTV9vcGJfTWltNWUxckZWa0lkMV9rSHQxdkZkeXFBVXljSDBTcEF4NldBSHk4NlFINy1VSXJTaGpzYU9TRFh1TkZRTzVPZm84c3FMZjBBajBlMHNHMVJHUQ?oc=5) (Thu, 24 Dec 2026 00:05:46 GMT)
+- [Stablecoin Bank Approval Granted - App Developer Magazine](https://news.google.com/rss/articles/CBMidEFVX3lxTE5mRHQ0d3ZJMUFiMk04a2N4MHp1U2wwTjdyT1k5eVQ3QVQ0Y1U3SS1JMWxPTkdfa3JLbzA0OG9JM2ZTRDd5SmdxQXU3V2xQRDM1aUJWNVRWSGxwV3E4Tl9NWXJCSDg3eWJPb1otX2dNeUptTWxj?oc=5) (Wed, 23 Dec 2026 23:00:06 GMT)
+- [US Treasury finalizes federal standards for state-level stablecoin regulation - US Muslims](https://news.google.com/rss/articles/CBMitgFBVV95cUxOV0NaeFdpX0I5LVpuSXk1SXV2THA3LWRUY0VqakxJVWZMejNIYXhuMTE2YUxGc29vVnFnMGVSanB2clBSckFwRC1UMWw0NE5SYkliREtDS21VVnE4ckRiTzd1azNmb1lyY2ZVQmxaVGVUQXpjQ25tc093MzhEZUJaVGpDTS0xRFlvamxhNG9OMkJ2aGRtem1aRVhiSmdIVTN4dUZxaF9rNGNkOFo2ZDVSSkRqdWxaQdIBxgFBVV95cUxOeHo3MU1vTFdKak1vc0EyZXgydWhJd3JjNlV6MHlOOTNDT0dJc2paQkxXaWRzTjJ5VmxFVi0zN1FMNHhCOHdsdk16cXdKcXU4RTVpZm5fT1FpcVNJenZld1haX0c4MmVhNU8ya0hiLXRCbGdLS2Y0ejd3aDRVdlFmVFE5OWVuQngyVTdENWRLNVFNck5HbDhDTjFHR0RvS3lyeks1Rjh4Y29NNEpQbDAtOXJ6ZExJd0xsQVhvcnl0eVdNZjlXUFE?oc=5) (Wed, 23 Dec 2026 22:54:05 GMT)
+- [OCC Mulls Stablecoin Backstop Rule Changes - Briefs Finance](https://news.google.com/rss/articles/CBMijgFBVV95cUxPMjhnOUdmUUJidzVDZktQVmhyWVBlenN6UTFGSE1OSGhqMngydVdxb0xWYXFJdDRTN2dKTzV2SW1GVDlhbHhPNm9WYU03U3MwazFrUlY3RFBWWWQxaS13YWxUc2dJcHhnNWVQVzg2M1dNWEp5SjYyb3lRN1J6V1NzdlN4TEQwYl9WeVc2UzZR?oc=5) (Wed, 23 Dec 2026 22:16:00 GMT)
+- [Treasury Sets Safe Harbor for State-Licensed Stablecoin Issuers - Bloomberg Government News](https://news.google.com/rss/articles/CBMingFBVV95cUxNbmY0NUN4Z0NnQjNlYW9hRTFIMmt0X0ZBOUNkU3A5eHpQaFNzTTVERWRxeFdCMHc2VzJHVlpZYmtab05vNjNpMjNJdjhZNC1iTjFLOU9WRl92T19Mdmt0VE9FUThHY20xY0NfX0Fta3NscVVCZ2lVSGplRmJwTFBPRUpKZ3ZaZVVaN21hZnVzWHItVWpBOGd6WGVjWHgzUQ?oc=5) (Wed, 23 Dec 2026 20:39:00 GMT)
 
 <!-- END_dashboard -->
 
