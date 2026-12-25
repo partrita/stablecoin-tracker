@@ -1,14 +1,14 @@
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-24 04:17:49 (UTC)*
+*Last Updated: 2026-12-25 03:58:28 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$266,954,789,292** | 🔴 -0.07% | 🔴 -0.69% |
+| **$267,634,901,646** | 🟢 +0.25% | 🔴 -0.49% |
 
 ### 📰 Latest News
-- [Treasury Just Gave State-Licensed Stablecoin Issuers A Year Of Breathing Room, And A Hard Cap On Growth - Forbes](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeFowaHF1aTl2V0s0NXlYZm9wamZFZEZJZzltVjUyaGZ1NjFNMy16ZTVyMlNxTEZpbzl0UEhRdktheFBGb194cUNYYlBsb2RjZmk2Z1lPTEFySFczaGxGUFBvck1KcnZZUXczTUU0U3VTTTZFMzhQTmFBYzBFdjM5SXM3aHIydmpGWC1TTnd2VzVZWFZXYjdGTV9vcGJfTWltNWUxckZWa0lkMV9rSHQxdkZkeXFBVXljSDBTcEF4NldBSHk4NlFINy1VSXJTaGpzYU9TRFh1TkZRTzVPZm84c3FMZjBBajBlMHNHMVJHUQ?oc=5) (Thu, 24 Dec 2026 00:05:46 GMT)
-- [Stablecoin Bank Approval Granted - App Developer Magazine](https://news.google.com/rss/articles/CBMidEFVX3lxTE5mRHQ0d3ZJMUFiMk04a2N4MHp1U2wwTjdyT1k5eVQ3QVQ0Y1U3SS1JMWxPTkdfa3JLbzA0OG9JM2ZTRDd5SmdxQXU3V2xQRDM1aUJWNVRWSGxwV3E4Tl9NWXJCSDg3eWJPb1otX2dNeUptTWxj?oc=5) (Wed, 23 Dec 2026 23:00:06 GMT)
-- [US Treasury finalizes federal standards for state-level stablecoin regulation - US Muslims](https://news.google.com/rss/articles/CBMitgFBVV95cUxOV0NaeFdpX0I5LVpuSXk1SXV2THA3LWRUY0VqakxJVWZMejNIYXhuMTE2YUxGc29vVnFnMGVSanB2clBSckFwRC1UMWw0NE5SYkliREtDS21VVnE4ckRiTzd1azNmb1lyY2ZVQmxaVGVUQXpjQ25tc093MzhEZUJaVGpDTS0xRFlvamxhNG9OMkJ2aGRtem1aRVhiSmdIVTN4dUZxaF9rNGNkOFo2ZDVSSkRqdWxaQdIBxgFBVV95cUxOeHo3MU1vTFdKak1vc0EyZXgydWhJd3JjNlV6MHlOOTNDT0dJc2paQkxXaWRzTjJ5VmxFVi0zN1FMNHhCOHdsdk16cXdKcXU4RTVpZm5fT1FpcVNJenZld1haX0c4MmVhNU8ya0hiLXRCbGdLS2Y0ejd3aDRVdlFmVFE5OWVuQngyVTdENWRLNVFNck5HbDhDTjFHR0RvS3lyeks1Rjh4Y29NNEpQbDAtOXJ6ZExJd0xsQVhvcnl0eVdNZjlXUFE?oc=5) (Wed, 23 Dec 2026 22:54:05 GMT)
-- [OCC Mulls Stablecoin Backstop Rule Changes - Briefs Finance](https://news.google.com/rss/articles/CBMijgFBVV95cUxPMjhnOUdmUUJidzVDZktQVmhyWVBlenN6UTFGSE1OSGhqMngydVdxb0xWYXFJdDRTN2dKTzV2SW1GVDlhbHhPNm9WYU03U3MwazFrUlY3RFBWWWQxaS13YWxUc2dJcHhnNWVQVzg2M1dNWEp5SjYyb3lRN1J6V1NzdlN4TEQwYl9WeVc2UzZR?oc=5) (Wed, 23 Dec 2026 22:16:00 GMT)
-- [Treasury Sets Safe Harbor for State-Licensed Stablecoin Issuers - Bloomberg Government News](https://news.google.com/rss/articles/CBMingFBVV95cUxNbmY0NUN4Z0NnQjNlYW9hRTFIMmt0X0ZBOUNkU3A5eHpQaFNzTTVERWRxeFdCMHc2VzJHVlpZYmtab05vNjNpMjNJdjhZNC1iTjFLOU9WRl92T19Mdmt0VE9FUThHY20xY0NfX0Fta3NscVVCZ2lVSGplRmJwTFBPRUpKZ3ZaZVVaN21hZnVzWHItVWpBOGd6WGVjWHgzUQ?oc=5) (Wed, 23 Dec 2026 20:39:00 GMT)
+- [Bank of Korea: 71% of Banks, Brokers Eye Stablecoin Deals - CoinMarketCap](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYkpybnRHbEdwT0FlOFEwRE5iTTJPdENzN1FoSEhzNHpmbFR3ZjlnMncybnJtYWdaSUF1TG51Z1BwcjNwdWM2cldGamZkYWlWcEt6VGNBdEppSGdSQXF2dkxaWmM0S0gteDdscmg2c0FGaXZ1ekpzLWJTR1pfaUN0ckJEYTNUNS1WUlNHeWZwS2xUaTFtMDM3UQ?oc=5) (Thu, 24 Dec 2026 22:15:00 GMT)
+- [Treasury Gives State Stablecoin Issuers 12-Month Safe Harbor - CoinMarketCap](https://news.google.com/rss/articles/CBMilAFBVV95cUxOU2Z6R1dValM4SkFGeXVzNlRBQTgzaFk3cUtwRnowR3RrTGktSVoyOFczanpJTC1RR1ZqQkRnQXZzSEJ2T2ZSRzFTa1I0VzhZQTFlU0Nhbk5uVXpHNkZVamRDZVRrenJINi1zemptVm1mcnNhc2QyQ3JpSmpmdkl1aExhZ25kTWN5SkhINTBlaThWVVQ2?oc=5) (Thu, 24 Dec 2026 19:45:00 GMT)
+- [Treasury Establishes Principles for State Stablecoin Rules Under GENIUS Act - PYMNTS.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxNRGw5Wl9KYk5LLWhJTktmT2trU0RzR1RhOUVLWl9lN0lndzNEZVN4akt0RzM1OEFCSnc5cHhTTUVGVkNRZFpyWUE2LVUtc1c2NlY2S3RYczlYREJleVpyX2t6aFNmczRRUXh2V2hTVkhMZzRCU3ZFd2Q4OUZqTVNQVzZlMlZHd0pzNU5fRzljT2pMellHRFc4UHd5OS1MZFdEZEdTaE91MDVYVWoxTkdLV0taZFItUQ?oc=5) (Thu, 24 Dec 2026 19:23:27 GMT)
+- [OCC Revises 12-Month Stablecoin Funding Rule - Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPM2g1ZEZjOTl4MTU1Nkc4SWNXMW43Zno3UkkwdUNHcV9xdzJSM1JaZVB2dF9QR1YwWE1sNHpOaElmRU5kNHBBblJIWU0tclBGVTFTbVJRYzAxNElfTlU0NkdoblJLWjFVOTBVTFlseFcwQ09QNjRIY1RPaXhTTHgySFJHa3VKLVJlb2xfcmFpTGRZQQ?oc=5) (Thu, 24 Dec 2026 18:58:00 GMT)
+- [OCC reviews $1.3 billion stablecoin buffer under GENIUS Act - Crypto News](https://news.google.com/rss/articles/CBMibEFVX3lxTFBGanRiUWdFZy1kY0pCQVU3RUZmQXBWS29XRlg3OWlNNFhqQVpzdDRXa0M5T1hId0lzSUpwelNLOHdUcE1CX2RWdm9xajNyR2otV0VzdFFaTlV4VFEtUmt2a1VfMGI5bDdzSGtEdg?oc=5) (Thu, 24 Dec 2026 18:30:00 GMT)
