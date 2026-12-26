@@ -10,11 +10,11 @@
 <!-- START_dashboard -->
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-25 03:58:28 (UTC)*
+*Last Updated: 2026-12-26 03:57:07 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$267,634,901,646** | 🟢 +0.25% | 🔴 -0.49% |
+| **$267,896,575,656** | 🟢 +0.10% | 🟢 +0.09% |
 
 ### 📈 Charts
 | Market Cap History | Market Dominance |
@@ -22,11 +22,11 @@
 | ![History](data/stablecoin_marketcap_plot.png) | ![Dominance](data/stablecoin_dominance_plot.png) |
 
 ### 📰 Latest News
-- [Bank of Korea: 71% of Banks, Brokers Eye Stablecoin Deals - CoinMarketCap](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYkpybnRHbEdwT0FlOFEwRE5iTTJPdENzN1FoSEhzNHpmbFR3ZjlnMncybnJtYWdaSUF1TG51Z1BwcjNwdWM2cldGamZkYWlWcEt6VGNBdEppSGdSQXF2dkxaWmM0S0gteDdscmg2c0FGaXZ1ekpzLWJTR1pfaUN0ckJEYTNUNS1WUlNHeWZwS2xUaTFtMDM3UQ?oc=5) (Thu, 24 Dec 2026 22:15:00 GMT)
-- [Treasury Gives State Stablecoin Issuers 12-Month Safe Harbor - CoinMarketCap](https://news.google.com/rss/articles/CBMilAFBVV95cUxOU2Z6R1dValM4SkFGeXVzNlRBQTgzaFk3cUtwRnowR3RrTGktSVoyOFczanpJTC1RR1ZqQkRnQXZzSEJ2T2ZSRzFTa1I0VzhZQTFlU0Nhbk5uVXpHNkZVamRDZVRrenJINi1zemptVm1mcnNhc2QyQ3JpSmpmdkl1aExhZ25kTWN5SkhINTBlaThWVVQ2?oc=5) (Thu, 24 Dec 2026 19:45:00 GMT)
-- [Treasury Establishes Principles for State Stablecoin Rules Under GENIUS Act - PYMNTS.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxNRGw5Wl9KYk5LLWhJTktmT2trU0RzR1RhOUVLWl9lN0lndzNEZVN4akt0RzM1OEFCSnc5cHhTTUVGVkNRZFpyWUE2LVUtc1c2NlY2S3RYczlYREJleVpyX2t6aFNmczRRUXh2V2hTVkhMZzRCU3ZFd2Q4OUZqTVNQVzZlMlZHd0pzNU5fRzljT2pMellHRFc4UHd5OS1MZFdEZEdTaE91MDVYVWoxTkdLV0taZFItUQ?oc=5) (Thu, 24 Dec 2026 19:23:27 GMT)
-- [OCC Revises 12-Month Stablecoin Funding Rule - Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPM2g1ZEZjOTl4MTU1Nkc4SWNXMW43Zno3UkkwdUNHcV9xdzJSM1JaZVB2dF9QR1YwWE1sNHpOaElmRU5kNHBBblJIWU0tclBGVTFTbVJRYzAxNElfTlU0NkdoblJLWjFVOTBVTFlseFcwQ09QNjRIY1RPaXhTTHgySFJHa3VKLVJlb2xfcmFpTGRZQQ?oc=5) (Thu, 24 Dec 2026 18:58:00 GMT)
-- [OCC reviews $1.3 billion stablecoin buffer under GENIUS Act - Crypto News](https://news.google.com/rss/articles/CBMibEFVX3lxTFBGanRiUWdFZy1kY0pCQVU3RUZmQXBWS29XRlg3OWlNNFhqQVpzdDRXa0M5T1hId0lzSUpwelNLOHdUcE1CX2RWdm9xajNyR2otV0VzdFFaTlV4VFEtUmt2a1VfMGI5bDdzSGtEdg?oc=5) (Thu, 24 Dec 2026 18:30:00 GMT)
+- [Tether and Circle Discuss Stablecoin Rules With Thai Regulators as Wallet Transfer Limits Ease - TradingView](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaXAySjhSREN4SEJTNnJ1Qm1WY0lBd0hneE9DRkhyX1hYRlh0X0dpWUppVmlQTVMxVFpFeEtHdk9ycWFnSlh4dUFmS29VMG9HZzl0NzdXcWppaE80aGxSeUZVS0Y5T2hXTHFkTTNubDEtWjdGdFZWbzFMcGhCdzRnUERaWXdhNVRWMnFvaXFxdVIxbkxDODNEcU1OMTJXTVRJRlBGR1FzR19kVk1IcWluVS04bHljakVVZmttWTF4WWRlZ3JhUU1EcHVkMTJlN0xXNjNrZWlFMjhPTnZCUlgtNE00aUtpOGVid3cwZXhR?oc=5) (Sat, 26 Dec 2026 00:35:00 GMT)
+- [REGULATION &#124; U.S OCC Reconsiders $1.3 Billion Stablecoin Operating Buffer Under GENIUS Act - BitKE](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVU00NlJ1MTlBMm5RY2pDWXVtNHhPU0lXTmFaX2kwTHNrb2NKR044dmZuZnJBZHljcGRFNmg4d2x5MjdCVmU3NW1OQ1VTSVpsSFI5TlcyaVh6cG41ZjhYTFpsUHBGSk1zT0tLUUtBUVhDLVJ1WW9ydFlYNnVJcUpVYUo2LUdxXzBoVmNnUDI0SHlVVVJU?oc=5) (Fri, 25 Dec 2026 19:00:23 GMT)
+- [AI Agent Payments Meet Stripe&#x27;s New Stablecoin Bank - FinanceX Magazine](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbnVKY0g5U01CUEhwWFJEOGd5ei1WM2dERTlOVFNjYkJ2aFBUVV90TE1qS1RxYmIxRV8zWDJrVVJDVHJUOWRGZWR3YXFTN1FCVUhzZjhhT1RrN3hxaDFwRDhkT3U1U1prR2w4UXhSaUU2UEpuT2lDMURPN1ZmWTdsMllfVjJqUklMWUZFQzBhVjZ3Zw?oc=5) (Fri, 25 Dec 2026 19:00:11 GMT)
+- [SBI to Open Its Yen Stablecoin to External Wallet Transfers - Finance Magnates](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa0FFdVEtVFpyU1NGUFFMU2pCN3NDMGw3R3MtY1ptVjhyeW9iLW1LbC1LY3kzNjZvV1M2Y0VrQjVfRXFCejJCNVlSaktZT1BtUFJSRWFCLVdLNDJBQVpyd01rU3pBN2hXaHJBb1BvUkJPTG5rcHg2UElVLUFZZVZNQzR2dHJvYUFUMmRUeGtMZFpHblphLUNMVVZWLWdjVXpCcm5FQnVzR3FuTDA?oc=5) (Fri, 25 Dec 2026 17:28:08 GMT)
+- [South Korea sets a 2027 target for stablecoin payments as hospitals test them - Crypto News](https://news.google.com/rss/articles/CBMifEFVX3lxTFBGNkxRVU9aT3BXNlJoZ19ORE14RnFOb3ZOMjVTTHByVkw4TTdHdDA4TDFQczNBaVprYnZnWVU2U2dQV1FZYi0xS3otWXlLVEwyc2NHMzVxX0ROSmtyU1c0UW9HOXR5dFVaa3hVOUdIYUhnaVktVHFCOTljN0o?oc=5) (Fri, 25 Dec 2026 14:48:35 GMT)
 
 <!-- END_dashboard -->
 
