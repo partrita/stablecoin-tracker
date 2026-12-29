@@ -10,11 +10,11 @@
 <!-- START_dashboard -->
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-28 04:00:22 (UTC)*
+*Last Updated: 2026-12-29 05:24:12 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$268,086,268,666** | 🟢 +0.03% | 🟢 +0.06% |
+| **$267,232,494,843** | 🔴 -0.32% | 🔴 -0.13% |
 
 ### 📈 Charts
 | Market Cap History | Market Dominance |
@@ -22,11 +22,11 @@
 | ![History](data/stablecoin_marketcap_plot.png) | ![Dominance](data/stablecoin_dominance_plot.png) |
 
 ### 📰 Latest News
-- [Could Stablecoins Be Taking Demand Away From XRP, Stellar and Ethereum? - 24/7 Wall St.](https://news.google.com/rss/articles/CBMixwFBVV95cUxPN2NITVgtV1lDbi01LUxqeGJ4RGxFemE2elItc3VrQmlFdVhJdzBkWjNLRGxpSjNBYTBRdEJJTE52NkdtbW5mamlxbkF5bUd0TmRSQ0RfdDZjNEZWeUVWY3lkVmxlVHVEajV5c2EwVWRCNk5ZbEtqakVodlJRMzdfRElhUDNMUzdMTUFNV2xpcHBvd3BnMGExTlhHdUxxN1UxVGthbVhaVndmTTBEb1R3VnpOTk83YVhYdzlVT0pjazQ3T3MwYXlJ?oc=5) (Mon, 28 Dec 2026 02:23:00 GMT)
-- [USDC Falls Below Half of Solana’s Stablecoin Market - The Defiant](https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDZTYm42WExzS2Q5UGdfV0V4M3VoakptT2R0amg1VUFIcXVoY0ZEZ0lVMnZJZmt6MXBJOUd1cEo0YU5oVnFTZ3pOSEkxa19JZ3E5RHBnUTBWNGI3RU5VM1kwa3VZSWhYWWJBTDhsWFpNMWcwdHZyenFtT3VIaXFsYlZncERJYmp1RXUwbkpoMA?oc=5) (Sun, 27 Dec 2026 23:51:16 GMT)
-- [How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank? - CryptoSlate](https://news.google.com/rss/articles/CBMiowFBVV95cUxQa0tsdEd1QTZiY3VZc0hiYmZmb0FOdkhSTmpYY2xUQkpmOFhRVy1XT1lVN3N4eUV2bGdFZFhwY0lwZkdYRnc0andHaWdZMHMtbVBTSTAxWnIxSEpvRngtLUlQWU4xVkdXTWU5ZlRZSmxUem9rSzJVV1NhdkoweUl4YkMyNU00MTN4T2lrWkFrcm9DZUdYVDl2ckYtdEhXVHNtd2E0?oc=5) (Sun, 27 Dec 2026 23:00:18 GMT)
-- [SBI to Open Ethereum Transfers for Yen Stablecoin JPYSC - The Defiant](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaUNYUzMxSDliRzNJa0FYY1NPRDdsVkotU0h5akZ3QXZVYXlEWkhrTzF0WDJsMVB4ZW4ySWFlYmlxWVRNanZJYlMwQ0RURGV2SzFjMmVkQl9OaEo4SDNQRmVnR1RHVmdwRUMzRW9iVFN1VkVxQ1M5UkctV1JvYUI4Z3ZETGtRRkZGRFhiZWxlTEx6aDZEU2dQdF9hV2t3eVpISnBaczFrTlU?oc=5) (Sun, 27 Dec 2026 12:41:57 GMT)
-- [STABLECOINS &#124; Over 1/3 of Solana&#x27;s Stablecoin Supply in 2026 Sits Outside USDC and USDT, Up From Just 4% a Year Ago - BitKE](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTFhHd0NpQUNwSHpqX1VnekFtczd2eG94VWFqWW5nTHhtYnZUSVV4XzhQZFhvSlhYWWtvaVkxdHY5NzZxMHloRmpOeVVnSkE1SDljdnowLVI2NEhuVk02cTZEaUs4WVY1VTRPUTk4dFNTTkYzUFRTMHJYOUw1VFdPbWNjSQ?oc=5) (Sun, 27 Dec 2026 10:00:00 GMT)
+- [3 Digital Payments Stocks in Focus as Stablecoin Rules Reach Mainstream Finance - Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVGtscjMwWDRQeVVkeFgwcmNXbnNYV0pkemhnM2tkVkFORm1VdFFCc3VUZmkzeHE5TklSMEtuWl8tQWJSeFJ5OTRYdmJvZm1UaXJOdVhBLUN2anhPbE9hb2VxSGVaZzVOdlNnV2YwRDFSMi1hSm5lODFBR2J4NkhVeUFnVHB1cFFBU090a1hMcC1wazRWbVdqU09pNDU?oc=5) (Tue, 29 Dec 2026 02:07:00 GMT)
+- [Japan Yen Stablecoin Can Move to Your Wallet January 6, but Code Still Allows Seizure - Tech Times](https://news.google.com/rss/articles/CBMizAFBVV95cUxNWmx5S3BCTThjZll3ZEdtbFBNbjNNQV9ScjRmNm1jNElScnUxM1RqNUJ5Q2htSGtBd0EteE5jVVZSUUh0MHVianNoWW5DWGRxY1RTZTBLZFhsSTZ3SWFqWGVYTk5GaGU2eHYwUE41X0RHSEFoM1N0eEpNaU9PbmEya0VvdmFKalYxc2ZFTVVpX0taNHdtcUc3SDZhZkVGeWNuZjRLMDFSTFNYZjFBdGlNVnF5Ui1Bdmh2bHBXUm5RWld6Zm1lbjdjNTdIVTU?oc=5) (Tue, 29 Dec 2026 01:48:25 GMT)
+- [Hong Kong’s First Two Licensed Stablecoin Issuers Have HK$692 Million in Circulation, One-Third of Estimated Break-Even Threshold - TradingView](https://news.google.com/rss/articles/CBMimwJBVV95cUxQMm5YeGtQUkhIQk1CZm5WZ2lHTkpjQ0lpUTZtcE54a1psZ1RwV3p3RnZMUkZUTGhPaWs2QUNPM3RIM2xUMXRNS3lPRENCWDJLYlVuUlRTak5UdmNnR0E1VzhWNjl4cHN4SDFzc09iN2NBbU52RnZwUlZvNnRCS1VUMEF0Y2NYZlJIM1BqQjdSWHJfWnlSaUt2dUgyMUdBN05JVG1VWWVrSm1fSW1RWmZ0MUZORlJxVUxwN1JUT01Vb25QQnQ0UEZKZG1xaFRkbnhlZnhlc0ZzckFXdzRQVWtROTVvTkxjUDNhdFB0dzlzc3JaTkI5MHQ1WmVoTGh0T3JMaEFwS2d4LThEOFpfLWppM1NoNEJzUnVseTNz?oc=5) (Tue, 29 Dec 2026 01:38:00 GMT)
+- [Ethena Adds Tether’s USAT to the Assets Backing Its $5 Billion Stablecoin - unchainedcrypto.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOUhjdG03NUVsSGxQcXhhUXFsMDMxMnB0VklGYi1PZ08xeENjeFJIU092SktIMVY5dVY1Z3d1VTloM2hkSFc1NkZtOUlUY1Q5aHAycVlrcWsya19SOXhQOU93SXlIWHpLT3cxT1RhSk5pdEpaNk4wMUh3OGhqMmhTUFA5bEZmX0FSOGNxMW9wR29WcGhQOGhFU0EzRmN4d0F5ekE?oc=5) (Mon, 28 Dec 2026 20:45:00 GMT)
+- [Texas-Based Ark Bank Moves Closer to Becoming a Stablecoin Specialist - PYMNTS.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZlJNQkFEYU1vNllPQ1FzaGtjbXVhcXUzaWZMRWZlOTd4ai1BdFZDZk5EWHc0bHhvQXhPZ3FaZXBkUGZJR2FwaHIxS1VaVUdIcVpDTjVUZE94dUc5dkM3Nzd2YVNZc3Zmd1JBVERnbTFjcEd5ZlRSUlhjQ2dfS0wyek5GcjJnRXNBN2pOcw?oc=5) (Mon, 28 Dec 2026 20:19:41 GMT)
 
 <!-- END_dashboard -->
 
