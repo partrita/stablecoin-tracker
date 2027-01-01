@@ -10,11 +10,11 @@
 <!-- START_dashboard -->
 
 ### 📊 Market Overview
-*Last Updated: 2026-12-31 04:30:15 (UTC)*
+*Last Updated: 2027-01-01 04:46:31 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$267,230,306,328** | 🟢 +0.01% | 🟢 +0.10% |
+| **$266,971,892,160** | 🔴 -0.10% | 🔴 -0.25% |
 
 ### 📈 Charts
 | Market Cap History | Market Dominance |
@@ -22,11 +22,11 @@
 | ![History](data/stablecoin_marketcap_plot.png) | ![Dominance](data/stablecoin_dominance_plot.png) |
 
 ### 📰 Latest News
-- [NY Aligns Stablecoin Rules With Federal GENIUS Act - Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxOTzREeERIRHRyZ2ZLTmpSVWQybGVTbU56a0tzNzNkaWQtSGdTZmdUQ1BfVXduNDA3VWRvOXJTWHhjdGtlcUxaM0tjLUh2cnBMVllXZlhFeFQ3dUJwWV9rakRJQ01YVXdVbEpFaEdtTU9QSlY4MExGZ2hSQUp2NEF3T2VfRlZCRlNILU16VmtuRzZXQQ?oc=5) (Thu, 31 Dec 2026 02:07:00 GMT)
-- [Crypto&#x27;s 2027 outlook: Bitcoin&#x27;s recovery, quantum security and a $600 billion stablecoin market - The Block](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUpWMk9YTWFNbkdTV0tUbENqREFUdTV2YTgzRHd3YWgzZGIxZ1hKd1N4dzI0RnpMWGNuU1VPUVBzOXJaaVNSaFlJZFFtWk51c2FibHl2czRKLWJJaGVfSmxxMl9qU2t3YmtrZWdHZnBZckM5a3pwNmlLYXlVVmRabzdQZE1pUHQ1ZnVtVjd6bHBVdkJTZ2NDYTdRTmxOZEp4cDZtSEc0VVZVYkRWeVJFRzR4NXNraG5qTjJqUlN5Wlp2b1Q3MTRoNFYzRk1YcGs1RV83RnJn?oc=5) (Wed, 30 Dec 2026 22:31:02 GMT)
-- [New York Issues New Rule for Stablecoins - WSJ](https://news.google.com/rss/articles/CBMigwFBVV95cUxNcE1md3FFTkdsYmpmblROWGNaNGE4cnVqTGhPVkYxVjFzX3htY1E0ZGNRVnpiTnN6VnNKbkNYTXRxMlgwUXQ3MDNzVGNnWUc5VVpEMkhKTlBuZlUxMkZFSlJ2dUhBV05VNUpWOXNCaGNDb29uQlRpb0hSS0xxRWVJVjBjUQ?oc=5) (Wed, 30 Dec 2026 21:22:00 GMT)
-- [New York Sets New Risk Controls for Stablecoin Issuers - PYMNTS.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxQVDhGQ0swU0tXTzZkOGV5c2ZycE00akhZQV9jeGJZWEVKMUkxRGVLZ0RuX0dYalRlMzBNV0JXelZjb1lyeTE3T0p3a1pid2tWNjlnVWlNTXhiWkx3SkV6QkVJSVZHRVQ3Q0Zub0RQOTRDY3lGb19rZThGSEllRHFOTzAwa1B5d0d0QmVZYklGVE5aZF9DODBsVTQxYjM5MElJbEIyYkVXX1dVX2xrRXhzSlU5eVgtRzhkV0xBMg?oc=5) (Wed, 30 Dec 2026 21:14:53 GMT)
-- [Fidelity and SoFi Lead Stablecoin License Seekers Before GENIUS Deadline - PYMNTS.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxQVUNRTzEwMHMxd2VhcEd1dW1pYk0yT2RITzQyU2U0NEJYb1MxRlkweXJOV09rZGpQbHRFanFDb0FUbTNLOVVHX2Q3b2h5SkdGUGMxd1hEM3FDSy02R0VsWGFLMjNPUVkzd0U0bGJtems0WkZoTG9QUTFKd3h1OVVGaENuN1FZY081OTVyUEgyMTV3ejNUWEZxMDdEX3R6a1RCTkwxMG50amJHY0R4REE?oc=5) (Wed, 30 Dec 2026 21:09:51 GMT)
+- [New York eases stablecoin listing restrictions that have been in place since 2023 - CryptoSlate](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV2ZXM29pVmh6cF9ZTFNzRTZ4aE11TEJkQTJWOUZmQTVFZmdKNF84RC0yeHdzeFluUWNNQ0NVdkZ1WnU5djV3eHAwZ2I2bzRlMkpXLUliVDFWVVpaWFpqRkJzSG55SHBXc2txREdVM29ITFB3ck83cjFjdTgtbkFlbklNN0FtblJwR1hOX3NhZENOMElvQ0ZoN2t2bkx3Z1hRV01EX1R4QU10Zw?oc=5) (Fri, 01 Jan 2027 02:10:00 GMT)
+- [Ripple&#x27;s Big Year: Bank Charter, Robinhood Deal and a $3B Stablecoin - Bitcoin News](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaWxkR2g1VlVkRWtzYUYtUHpqMndaVm4zNGRod1ExWDhvLUFmUHpycVBhSFdUUDZXQUx0VG9NYXZUZ2VmbUsxYjE5dzF2YWNzVC1wblkzSXFCNjY2SGZ1UGVBdHcwcmdYMElGcTA4UmZGbzNJYUUySUNjZkdCNVJ6dlBIWGN0RFB0cWxEZjIyXzZqX1lxclgwSA?oc=5) (Thu, 31 Dec 2026 23:10:16 GMT)
+- [Stablecoins Aren’t FDIC-Insured – Use Them to Move Money, Not to Save It - Money Crashers](https://news.google.com/rss/articles/CBMia0FVX3lxTE1UWHo3ZTB2NDlISGFmV01jY2lsb2IwSjJiU3czT3ctd0Z5Y1FzR2dJZUt2TVJtVkVCQlR3TWE4ei1MZU5UMHVKMHJibnlraExac3NyRmR1Z1ZGQ05PS3R6RnVFSHFsRk9iZVpR?oc=5) (Thu, 31 Dec 2026 19:50:00 GMT)
+- [Could New US Stablecoin Rules Change XRP’s Role in Ripple Payments? - Yahoo Finance](https://news.google.com/rss/articles/CBMingFBVV95cUxNR2xWRFg5WU54cl9yZ0V3R0lyYUpxVFFKam85NFNLLVQ5ZkQyVnlRc3F3RkJQRDMzUUNCQVZfalVWazdFN1dLS3EzcnllV3FCdGxuUnVOYVNrVU00RlN3U2s1RmlwT0Q0d0xrRThvYzZmZFNMMjZNcnI3U3hqd05lNlNldG80dmlUMkdXT2xrOUZ0d0ZYam81NUE5ZHpQZw?oc=5) (Thu, 31 Dec 2026 18:16:58 GMT)
+- [Could New US Stablecoin Rules Change XRP’s Role in Ripple Payments? - 24/7 Wall St.](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbm9FOVYzUmdNeG5OX0hzOVlXU0N0dUZNS3dmUHZXMnFma2lVVzc0b1U2ZGxzY1dsLU5kZl9GTHdPLVJwRXpUNVlmNmZpSGg3RXoyS1YxUTAxY3RzeTJHNXpZa28tazBxbUQ4VEdOajFoa0s1T0ZTR0tsbUxCQVB0Rm82dU9NcmM1Yk1vWWt5QTRSdFh0eFIwYjc5eEVvQ3l6VEo1VWg1TlhqbjFUcnBTZGNsU1hEaGFBeVZMUFVwblU3QQ?oc=5) (Thu, 31 Dec 2026 18:16:00 GMT)
 
 <!-- END_dashboard -->
 
