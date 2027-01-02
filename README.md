@@ -10,11 +10,11 @@
 <!-- START_dashboard -->
 
 ### 📊 Market Overview
-*Last Updated: 2027-01-01 04:46:31 (UTC)*
+*Last Updated: 2027-01-02 04:13:47 (UTC)*
 
 | Total Market Cap | 24h Change | 7d Change |
 | :--- | :--- | :--- |
-| **$266,971,892,160** | 🔴 -0.10% | 🔴 -0.25% |
+| **$267,201,879,443** | 🟢 +0.09% | 🔴 -0.26% |
 
 ### 📈 Charts
 | Market Cap History | Market Dominance |
@@ -22,11 +22,11 @@
 | ![History](data/stablecoin_marketcap_plot.png) | ![Dominance](data/stablecoin_dominance_plot.png) |
 
 ### 📰 Latest News
-- [New York eases stablecoin listing restrictions that have been in place since 2023 - CryptoSlate](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV2ZXM29pVmh6cF9ZTFNzRTZ4aE11TEJkQTJWOUZmQTVFZmdKNF84RC0yeHdzeFluUWNNQ0NVdkZ1WnU5djV3eHAwZ2I2bzRlMkpXLUliVDFWVVpaWFpqRkJzSG55SHBXc2txREdVM29ITFB3ck83cjFjdTgtbkFlbklNN0FtblJwR1hOX3NhZENOMElvQ0ZoN2t2bkx3Z1hRV01EX1R4QU10Zw?oc=5) (Fri, 01 Jan 2027 02:10:00 GMT)
-- [Ripple&#x27;s Big Year: Bank Charter, Robinhood Deal and a $3B Stablecoin - Bitcoin News](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaWxkR2g1VlVkRWtzYUYtUHpqMndaVm4zNGRod1ExWDhvLUFmUHpycVBhSFdUUDZXQUx0VG9NYXZUZ2VmbUsxYjE5dzF2YWNzVC1wblkzSXFCNjY2SGZ1UGVBdHcwcmdYMElGcTA4UmZGbzNJYUUySUNjZkdCNVJ6dlBIWGN0RFB0cWxEZjIyXzZqX1lxclgwSA?oc=5) (Thu, 31 Dec 2026 23:10:16 GMT)
-- [Stablecoins Aren’t FDIC-Insured – Use Them to Move Money, Not to Save It - Money Crashers](https://news.google.com/rss/articles/CBMia0FVX3lxTE1UWHo3ZTB2NDlISGFmV01jY2lsb2IwSjJiU3czT3ctd0Z5Y1FzR2dJZUt2TVJtVkVCQlR3TWE4ei1MZU5UMHVKMHJibnlraExac3NyRmR1Z1ZGQ05PS3R6RnVFSHFsRk9iZVpR?oc=5) (Thu, 31 Dec 2026 19:50:00 GMT)
-- [Could New US Stablecoin Rules Change XRP’s Role in Ripple Payments? - Yahoo Finance](https://news.google.com/rss/articles/CBMingFBVV95cUxNR2xWRFg5WU54cl9yZ0V3R0lyYUpxVFFKam85NFNLLVQ5ZkQyVnlRc3F3RkJQRDMzUUNCQVZfalVWazdFN1dLS3EzcnllV3FCdGxuUnVOYVNrVU00RlN3U2s1RmlwT0Q0d0xrRThvYzZmZFNMMjZNcnI3U3hqd05lNlNldG80dmlUMkdXT2xrOUZ0d0ZYam81NUE5ZHpQZw?oc=5) (Thu, 31 Dec 2026 18:16:58 GMT)
-- [Could New US Stablecoin Rules Change XRP’s Role in Ripple Payments? - 24/7 Wall St.](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbm9FOVYzUmdNeG5OX0hzOVlXU0N0dUZNS3dmUHZXMnFma2lVVzc0b1U2ZGxzY1dsLU5kZl9GTHdPLVJwRXpUNVlmNmZpSGg3RXoyS1YxUTAxY3RzeTJHNXpZa28tazBxbUQ4VEdOajFoa0s1T0ZTR0tsbUxCQVB0Rm82dU9NcmM1Yk1vWWt5QTRSdFh0eFIwYjc5eEVvQ3l6VEo1VWg1TlhqbjFUcnBTZGNsU1hEaGFBeVZMUFVwblU3QQ?oc=5) (Thu, 31 Dec 2026 18:16:00 GMT)
+- [South Korea’s Crypto Bill Stalls Over Exchange Ownership and Stablecoin Rules - TradingView](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLUN3c1R1UnRNcWtpdUpBWUt6aEt3R1hwVTRIdVpUMWJBU3lmeUhtQW4zWmtqcHdPdEFVWGZMcldpYVlndGR0Q2Q2Sk5KUGpCakVXQlRLX1ZRenlGeURpR1RVMmFKREU5MWx5aVV1NGtIakhqSVBwQjdMTXVuSk9OaEJRU2oxY1EwR1RiSHpaQXVULXZUQ2xHNElUTEE4Y1V2OFlrQ3BFQl9YeDhpMmpJcm9wNS01VUU1YzNjT0ZlMHRoTTFGRk9GUHB0M0hWbjAtbGMtamFyTQ?oc=5) (Fri, 01 Jan 2027 23:02:20 GMT)
+- [New York’s binding stablecoin rules take effect 18 January - LeapRate](https://news.google.com/rss/articles/CBMimgFBVV95cUxQdWJSakw4SElOeWc1UnNPLW9ZQU1wYXMtbTZFcWtHLTJHek5ZYUpsUXpkUTIwTTlvMHNoNnVTMi1VeTE1M0pkeDdNYkk4eG55RUpocmpBSkp0cVptVUNQSUg1X3hid1l1UldaREhuRE41XzdyVmRKb3dLVFV3X3NnalEwNlZDX0xHeG9oLU00NmJaWjFXUExxSHFB?oc=5) (Fri, 01 Jan 2027 20:54:00 GMT)
+- [Stablecoin Rules Set, But 2027 Questions Loom Large - Law360](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlQmEwNkJRSWtXd1IxamJZZ2tKUnR5VUNWSUk4SDc4NkxfS3cxakZmXzN5TUNsUG9rY0lsNk5GY0hKNElXald5ckVSMlZEeFZ3bVNpMmZR0gFWQVVfeXFMUGVCYTA2QlFJa1d3UjFqYllna0pSdHlVQ1ZJSThINzg2TF9LdzFqRmZfM3lNQ2xQb2tjSWw2TkZjSEo0SVdqV3lyRVIyVkR4VndtU2kyZlE?oc=5) (Fri, 01 Jan 2027 17:00:00 GMT)
+- [New York Adopts Stablecoin Rules Aligned With Federal GENIUS Act, Effective Jan. 18: - HedgeCo.Net](https://news.google.com/rss/articles/CBMirwFBVV95cUxONmloN2llV0t1d3F3eWRxbXJwcFRELXpwMHg1dHJFdGxPTlMwVlNBRHhvVEdkQXM1eGJKVDlNejFfRkFzbHNYM3o4d25iOXFCVXhld0VrRUhYenVPQ3ljXzc0R3ZXOE1sVW5xUW42M0ZjRVFjZTRhaVNOUkJyYkxjLWZ2UjYwRE4wY1VlUG1fZFVKeFJhemxfSEZSSFpzWlRkU2pOUFZjUG9RTGltcUZ3?oc=5) (Fri, 01 Jan 2027 11:54:48 GMT)
+- [Sykka Launches Virtual Card for Direct Stablecoin Spending - CoinDesk](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbEkwVmxrZ3VmZy04YkVJVzJBUXlqNEZvY3VJTFBwV1MtVzFZTkNXVXMtRlRFdDBVZ0RyejMtSURmR2hvT1lOV3NxamcydmYtOGtlR0piNF8zRXdtTHhWZ1lzaWx1YUFDU2hUS0NVSHRvVy13d1BGY3ppN3AyR3c1d091YnpJNFlEUzItZTRhUG9OMnN3a3Q2Mi1YRDlucjFEdVNYUG41bGxfOGNY?oc=5) (Fri, 01 Jan 2027 10:44:01 GMT)
 
 <!-- END_dashboard -->
 
